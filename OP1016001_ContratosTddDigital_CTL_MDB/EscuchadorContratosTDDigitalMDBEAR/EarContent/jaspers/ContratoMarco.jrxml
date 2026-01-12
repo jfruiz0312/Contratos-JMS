@@ -1,0 +1,1411 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="ContratoMarco" pageWidth="700" pageHeight="842" columnWidth="660" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="941dc206-cffd-4cac-8132-9594c70e2420">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<property name="com.jaspersoft.studio.unit." value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageHeight" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.topMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.bottomMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.leftMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.rightMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnSpacing" value="pixel"/>
+	<property name="ireport.zoom" value="1.5"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="pLogo" class="java.lang.String"/>
+	<parameter name="pNitApoderado" class="java.lang.String"/>
+	<parameter name="pNombreApoderado" class="java.lang.String"/>
+	<parameter name="pDuiApoderado" class="java.lang.String"/>
+	<parameter name="pNombreCliente" class="java.lang.String"/>
+	<parameter name="pDomicilioCliente" class="java.lang.String"/>
+	<parameter name="pDuiCliente" class="java.lang.String"/>
+	<parameter name="pNumOtroDoc" class="java.lang.String"/>
+	<parameter name="pCarnetResCliente" class="java.lang.String"/>
+	<parameter name="pNitCliente" class="java.lang.String"/>
+	<parameter name="pCiudadAgencia" class="java.lang.String"/>
+	<parameter name="pDiaContrato" class="java.lang.String"/>
+	<parameter name="pMesContrato" class="java.lang.String"/>
+	<parameter name="pAnioContrato" class="java.lang.String"/>
+	<parameter name="pIdDoc" class="java.lang.String"/>
+	<parameter name="pFechaFirma" class="java.lang.String"/>
+	<parameter name="pDireccionApoderado" class="java.lang.String"/>
+	<parameter name="pDireccionCliente" class="java.lang.String"/>
+	<parameter name="pTipoFirma" class="java.lang.String"/>
+	<parameter name="pFirmado" class="java.lang.String"/>
+	<parameter name="pTipoOtroDoc" class="java.lang.String"/>
+	<parameter name="pCorreoCliente" class="java.lang.String"/>
+	<parameter name="pDomicilioFirma" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<columnHeader>
+		<band height="69">
+			<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+			<staticText>
+				<reportElement x="136" y="20" width="375" height="39" uuid="a942eb86-73cf-4a4d-93b7-aeb465331f23">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[CONTRATO MARCO PARA OTORGAMIENTOS DE OPERACIONES BANCARIAS A TRAVES DE MEDIOS ELECTRONICOS (PERSONA NATURAL)
+BANCO AGRICOLA, S.A.
+]]></text>
+			</staticText>
+			<image>
+				<reportElement x="0" y="0" width="112" height="26" uuid="270f6324-b9db-4f47-b4d0-aaf2aec6d8e5"/>
+				<imageExpression><![CDATA["/imagenes/logo_BA01.gif"]]></imageExpression>
+			</image>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="699" splitType="Stretch">
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.FreeLayout"/>
+			<staticText>
+				<reportElement x="78" y="53" width="226" height="20" uuid="a6fb0db5-0dac-41a4-95e7-baad1725c978"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[1. BANCO AGRICOLA, SOCIEDAD ANÓNIMA]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="73" width="226" height="20" uuid="e976b853-0f6b-45fd-b3c3-779fe7ed2030">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[DOMICILIO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="93" width="226" height="20" uuid="4ad413e7-3387-4337-b500-666f0cd12447">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[NIT]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="113" width="226" height="20" uuid="73659b23-a51c-404e-b906-46fa26e8a508">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[APODERADO BANCO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="133" width="226" height="20" uuid="26033b6d-2e48-4187-892b-e28cf6ac9478">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[DUI]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="213" width="226" height="20" uuid="afe412a8-0f2b-45cb-80dd-183d81507378">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[NIT]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="304" y="53" width="286" height="20" uuid="2a28ae7e-d949-4124-8b1c-271e9338aeb3">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["\"BANCO\""]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="304" y="73" width="286" height="20" uuid="eef06247-8ad8-47b9-be8f-cf5925dec4ef">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["SAN SALVADOR"]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="304" y="93" width="286" height="20" uuid="9b57d8e5-e7f8-4981-9106-9f298f088918">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pNitApoderado}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="304" y="113" width="286" height="20" uuid="7243e520-845e-4223-89b5-3a17ace21a0e">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pNombreApoderado}]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement x="304" y="133" width="286" height="20" uuid="5a5178c2-2691-42fe-a7f0-920cca380ecf">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pDuiApoderado}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="304" y="153" width="286" height="20" uuid="fc6b7992-28e6-4b05-849a-6b41a34385fb">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["\"CLIENTE\""]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement x="304" y="193" width="286" height="20" uuid="3c3c5601-0e68-4fbc-a09b-2fb2bdd98253">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pDuiCliente} != null ? $P{pDuiCliente} : $P{pNumOtroDoc} != null ? $P{pNumOtroDoc} : $P{pCarnetResCliente}]]></textFieldExpression>
+			</textField>
+			<textField pattern="####-######-###-#" isBlankWhenNull="true">
+				<reportElement x="304" y="213" width="286" height="20" uuid="35d03ffb-9f2e-4a55-8b40-1c7e3a5c8b5d">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pNitCliente}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="78" y="193" width="226" height="20" uuid="678a9928-d1c9-4138-a79f-a3aa050f8d2e">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pDuiCliente} != null ? "DUI" : $P{pNumOtroDoc} != null ? "PASAPORTE" : "CARNET DE RESIDENTE"]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="78" y="153" width="226" height="20" uuid="209b6873-6895-4a66-8fac-7e558b7829e3">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["2. " + $P{pNombreCliente}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+				<reportElement x="76" y="21" width="510" height="30" uuid="ca147f3d-ad96-4fac-b608-10e6f41fab88">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement>
+					<font fontName="SansSerif" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Las partes contratantes aquí nominadas convenimos en celebrar el presente contrato para el uso de tarjeta de débito que regirá por las cláusulas siguientes:"]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="75" y="246" width="250" height="15" uuid="f89560c4-0ce4-447b-8681-88a3ff3733b8">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[1) ANTECEDENTES Y OBJETO.]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="78" y="173" width="226" height="20" uuid="c6c9ea47-ff7f-4de2-b620-b37d39701626">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["DOMICILIO"]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="304" y="173" width="286" height="20" uuid="cb750e93-6331-41f3-a99b-5566244cd267">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pDomicilioCliente}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="506" width="512" height="68" uuid="729b6f81-4195-4d62-a729-6f150cf86df4">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Significan todos aquellos programas o sistemas automatizados, desarrollos tecnológicos y/ o de telecomunicación, alámbrica o inalámbrica, fija o móvil, propiedad o bajo licencia o sub-licencia del BANCO, los cuales permiten que el CLIENTE y el BANCO convengan los Servicios Bancarios en forma electrónica y/ o remota. Las definiciones establecidas en esta cláusula serán aplicables en singular o plural, así como sus conjugaciones y modalidades, obligándose al contenido de las mismas."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="77" y="476" width="315" height="15" uuid="75cf0348-c2f8-4eac-8885-77c5c06073e2">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[2. DEFINICIONES]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="76" y="261" width="514" height="207" uuid="b668ac7e-87ba-4e53-a91a-4c267ea9e126"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[El CLIENTE declara que a la fecha ha adquirido y contratado diferentes operaciones bancarias y servicios las cuales se encuentran vigentes con Banco Agrícola, Sociedad Anónima, Institución Bancaria, del domicilio de San Salvador, en adelante el "BANCO", originalmente sujetos a la Ley de Bancos y su artículo 56 literal l) como mecanismos sustitutivos de firma autógrafa y bajo el régimen probatorio que el mismo confiere. Es voluntad de ambas partes ampliar el marco jurídico de estas relaciones sometiéndose a la Ley de Firma Electrónica y en consecuencia incorporar a través de la utilización de la firma electrónica cualquiera de las operaciones bancarias y servicios contratados o los que pueda contratar en el futuro y que el CLIENTE requiera, por medios físicos o a través de medios electrónicos, identificándose por medio de firma electrónica simple o certificada, de la forma en que las partes lo definan oportunamente en virtud de la trascendencia de las operaciones que celebren o contraten. En tal sentido, para la prestación de los servicios que se encuentran vigentes a esta fecha y que en el futuro contrate o adquiera el CLIENTE con el BANCO, se podrán éstos a disposición del CLIENTE por distintos medios electrónicos tales como: Cajeros Automáticos, Kioskos, Banca por Internet, Telebanca, Banca Móvil, etcétera; por lo tanto acordamos que con el objeto de darle eficacia jurídica y equipararlo a este método de suscripción a través de firma electrónica en sustitución de la firma manuscrita, se utilizarán en el proceso de identificación y suscripción de los documentos electrónicos necesarios para contratar, las condiciones contractuales estipuladas en el presente documento.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="491" width="258" height="15" uuid="660515e3-6887-4ae5-83b8-37184aba9c65">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[2.1 SISTEMAS:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="77" y="574" width="250" height="15" uuid="c8fe9569-9ce0-4bd8-8a91-bd206df5db5d">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[2.2 FIRMA ELECTRÓNICA SIMPLE:]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="589" width="514" height="107" uuid="afa9c920-1acf-4ac6-b321-27db9cc48cad">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Es un Conjunto de datos en forma electrónica, que se encuentran adjuntos a otros datos electrónicos o asociados funcionalmente a ellos, y que son utilizados como medio para identificar al autor o firmante del documento en que se contiene el mismo, para otorgar su consentimiento e indicar que el firmante aprueba la información que contiene el mensaje de datos, siendo este generado por medio de cualquier método de identificación, sean alfabético, alfanumérico, numérico, biométrico, o cualquier otro, generado por los desarrollos tecnológicos o sistemas propiedad del BANCO, entregada al CLIENTE, que le permite su control, uso, activación y modificación bajo su estricta responsabilidad, siendo el CLIENTE responsable de cualquier divulgación que haga sobre su firma electrónica o clave de acceso."]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="699" splitType="Stretch">
+			<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+			<staticText>
+				<reportElement x="78" y="34" width="250" height="15" uuid="e0412704-535b-4d98-a1fa-f9a1aea23dfa">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[2.3 FIRMA ELECTRÓNICA CERTIFICADA:]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="49" width="514" height="91" uuid="315d5418-8726-4245-96ef-080c4b8cbfed">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Se entiende por un conjunto de datos en forma electrónica, consignados en un mensaje de datos o lógicamente asociados al mismo, que permiten la identificación del signatario, su consentimiento y la identificación de los datos de creación de la firma es encuentran en exclusivo control del signatario, lo que permite que sea detectable cualquier modificación ulterior al contenido del mensaje de datos, a través de la obtención y emisión de un Certificado electrónico de firma electrónica, proporcionado y emitido por un proveedor de servicios de certificación de firma electrónica autorizado por la autoridad competente, que otorgará certeza a la firma electrónica certificada, garantizando la asociación de la persona con dicha firma."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="140" width="250" height="15" uuid="8d9edf9b-ddd9-4ac8-9f2a-721eedecd836">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[2.4 DOCUMENTO ELECTRÓNICO:]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="155" width="514" height="53" uuid="a7f39a77-ecf5-4530-81a4-202c1c020d24">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Se entenderá como aquel medio de expresión de la voluntad con efectos de creación, modificación o extinción de derechos y obligaciones por medio de firma electrónica en cualquiera de sus modalidades. Todo mensaje de datos, enviado, recibido o archivado por medios electrónicos, ópticos o de cualquier otra tecnología, que formen parte de expediente electrónico."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="314" width="250" height="15" uuid="6b08a5e3-3d2d-468a-b7ee-dce9dc6b2bb0">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[2.6 INSTRUCCIONES:]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="329" width="514" height="41" uuid="1d9e1309-07be-4587-b9f9-330fb3a971af">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Significa las órdenes y/o directrices elegidas de aquellas que permitan los menús de diálogo de los sistemas electrónicos, que en forma electrónica envíe el CLIENTE al BANCO a través de los sistemas electrónicos para convenir las operaciones bancarias y servicios."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="208" width="250" height="15" uuid="669c06df-bcb3-46d7-9dfc-5605be001c86">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[2.5 BANCA ELECTRÓNICA:]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="223" width="514" height="91" uuid="55046432-21e3-4541-a61b-9176a0527b75">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Se entenderá cualquier sistema propiedad del BANCO, ya sea por medio de Internet, Banca móvil, banca telefónica, mediante el cual el CLIENTE o sus autorizados les permite convenir o contratar mediante instrucciones y eligiendo las opciones habilitadas en el sistema, las operaciones bancarias y servicios utilizando medios de identificación de usuarios como firma electrónica simple o certificada. Para los efectos correspondientes respecto de los medios electrónicos o denominaciones de los mismos se entenderán como: E- Banca, Telebanca, Treasury Key, Banca Móvil, y cualquier otro servicio que el BANCO ponga a disposición del CLIENTE que permita contratar y manejar las operaciones financieras."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="370" width="250" height="15" uuid="12804503-2620-4bbf-a33b-9c28b17d4822">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[2.7 INTERNET:]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="385" width="514" height="77" uuid="8caeeb1d-58b8-49ca-b0df-ba496cce47fa">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Significa el medio de comunicación masivo a través del cual un equipo de cómputo que reúna un mínimo de características puede enviar y recibir datos, imágenes, voz, video y demás información a través de redes telefónicas locales o internacionales, vía cable o transmisión de ondas, incluyendo la vía satélite y demás redes públicas de comunicación, utilizando a su vez a diversas empresas proveedoras del servicio de conexión que mediante la utilización de computadoras denominadas servidores y ruteadores transfieren la información para que ésta llegue hacia el equipo de cómputo destinatario."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="568" width="251" height="15" uuid="4f56e040-effd-4430-bdf6-0d6caab53fda">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[2.9 OPERACIONES BANCARIAS Y SERVICIOS:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="462" width="362" height="15" uuid="16a03b6f-51fd-449a-a70f-fcd0ea4107a5">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[2.8 DOCUMENTO ELECTRÓNICO DE AUTORIZACIÓN DE OPERACIÓN:]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="477" width="514" height="91" uuid="6446db8a-d1a2-4b6b-8ff8-49827657837c">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Significa el documento que en forma electrónica a través de una asignación numérica se genera en los sistemas electrónicos del BANCO para acreditar la existencia, validez y efectividad de los acuerdos relativos a las operaciones bancarias y servicios que conforme a las disposiciones legales y reglamentarias vigentes, afecten o deban afectar los estados contables del BANCO, en relación a las operaciones del CLIENTE, que confirmará la aplicación de las operaciones en dichos sistemas electrónicos. El número o comprobante de autorización constituirá un documento electrónico que hará las veces del comprobante material de las operaciones de que se trate, con todos los efectos legales correspondientes."]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="583" width="514" height="39" uuid="c9fb0774-cfcd-4023-b6a4-1c4a0c96d05a">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Son aquellas operaciones financieras y bancarias activas, pasivas o neutras que incluyen cualquier tipo de solicitud, gestión, autorización, declaración y servicio derivado de las mismas que el CLIENTE haya convenido y pueda hacerlo en el futuro ya sea por medios físicos o electrónicos."]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="637" width="514" height="55" uuid="b9a094a9-951d-4426-b0f0-df8fd818188b">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Se entenderá como todas aquellas características, términos y obligaciones que corresponden a las operaciones bancarias y contratos que el CLIENTE haya suscrito o pueda hacerlo en el futuro con el BANCO y que se encuentran contendidas en los contratos, formularios, autorizaciones, condiciones de uso, declaraciones, acuerdos, solicitudes y cualquier otro medio en que se consigne la relación entre el CLIENTE y el BANCO."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="622" width="251" height="15" uuid="9842258b-4c79-41ae-9a36-f2fe00efb954">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[2.10 CONDICIONES CONVENIDAS:]]></text>
+			</staticText>
+		</band>
+		<band>
+			<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+		</band>
+		<band height="699" splitType="Stretch">
+			<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+			<staticText>
+				<reportElement x="78" y="61" width="271" height="15" uuid="cf9ba6ff-52c5-4c9c-9c7f-3633bd9717f2">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[3. DE LOS SERVICIOS POR MEDIOS ELECTRÓNICOS.]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="76" width="514" height="370" uuid="bbf82633-40f5-4302-ab29-7f4a8bcc92ae">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El CLIENTE acepta hacer uso de las operaciones bancarias y servicios que el BANCO ponga a disposición a través de sus canales electrónicos, entiéndase a través de los medios telefónicos, electrónicos, red de Internet o teleinformáticas alámbricos o inalámbricas, fijas o móviles, que ponga a disposición el BANCO, conforme a los términos y condiciones contenidos en este documento, tanto para solicitar las operaciones bancarias y servicios como para formalizar los mismos. El CLIENTE accederá mediante la digitación o introducción de su firma electrónica sea ésta simple o certificada, Como el BANCO lo requiera en base a los requerimientos de cada producto, y que podrán estar representados por diferentes tecnologías aceptables tales como contraseñas, PIN (número de identificación personal por su siglas en inglés), lectores de huella dactilar, o los autenticadores RSA Escurrid(también llamados tokens) con la que a partir de la confirmación del ingreso e identificación del CLIENTE o usuario autorizado, podrá convenir, solicitar, autorizar, acordar o celebrar aquellas operaciones bancarias y servicios bancarios, gestiones, declaraciones y contratos que los menús de diálogo le permitan, siguiendo las indicaciones que el propio sistema le señale, en el entendido que la identificación de la persona y el acuerdo de voluntades se tendrá por perfeccionado para todos los efectos legales a que haya lugar, cuando el propio sistema electrónico le proporcione una solicitud de confirmación del CLIENTE y se emita el documento electrónico del comprobante de autorización. El CLIENTE otorga su consentimiento en que, para el caso específico del operador telefónico u otro medio de transmisión de voz que permita el curse del tráfico de telecomunicaciones, el BANCO grabe los diálogos realizados para cada servicio o consentimiento en particular, con la finalidad de garantizar un buen servicio, por razones de seguridad, información que será clasificada como confidencial. \nEl BANCO autoriza al CLIENTE para que a través de la red de internet se pueda conectar al servicio, y de esta manera pueda tener acceso a los equipos y sistemas de cómputo electrónico (en adelante el computador central) que el BANCO tiene en funcionamiento para tal efecto. \nEl CLIENTE y el BANCO podrá interactuar por medio de comunicaciones electrónicas o mensajes de datos, tanto para la administración del servicio, como para otorgar los respectivos consentimientos que los sistemas del BANCO le requieran, en todos los casos el usuario deberá ingresar su firma electrónica en cualquiera de las diferentes opciones que anteriormente se mencionan a través de los mecanismos que determine el BANCO, o incluso podrá contratar con otros medios a saber pero sin limitarse a correo electrónico, mensajes SMS, u otro código de confirmación que permitirá en el sistema a la administración del servicio, entendiendo que tal procedimiento representará y se entenderá como identificación y autentificación de la persona que realiza el proceso entendiendo ser éste el CLIENTE, liberando al BANCO de responsabilidad en caso que el CLIENTE incumpla la obligación de no divulgación de sus  claves de identificación o firma electrónica."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="457" width="271" height="15" uuid="0bfd0b88-a652-4b0e-ba40-68a1d0de5360">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[4. OPERACIONES Y SERVICIOS.]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="472" width="514" height="227" uuid="db0bf4b7-60e5-4dd5-9011-a545dc7e2c9c">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El CLIENTE tendrá acceso a los productos que el BANCO ponga a disposición, para efectuar de conformidad con los términos generales consignados en las condiciones convenidas y contratos respectivos de cada operación en particular, y de acuerdo también, con los lineamientos que el BANCO tenga establecidos, entre ellos cualquier operación activa, pasiva o neutra que el BANCO habilite para poderse suscribir por medios electrónicos. El BANCO en cada nueva operación que contrate con el CLIENTE a través de los sistemas electrónicos, previa a su contratación y consentimiento electrónico, pondrá a disposición del CLIENTE, el texto de las condiciones contractuales y consensuales de las operaciones bancarias y servicios solicitados por este, condiciones que deberán ser leídas íntegramente por el CLIENTE bajo su responsabilidad, entendiendo el mismo que su aceptación electrónica a través de los mecanismos de identificación antes mencionados, constituirán plena aceptación de las condiciones contractuales." + "El texto de las condiciones convenidas y/o el contrato mencionado podrá ser impreso o no a voluntad del CLIENTE, así como conservado electrónicamente, por cuenta propia o a través de un proveedor de servicios de almacenaje de documentos electrónicos nacionales o extranjeros autorizados por la entidad correspondiente; entendiendo y acordando las partes que el único documento válido para invocar acción o reclamación deberá presentarse y conservarse en forma electrónica para su validez, es decir, en su forma original, por lo tanto que cualquier copia física o reproducción impresas no constituirán más que una referencia, pero nunca prueba de la existencia de las condiciones convenidas y/ o contrato electrónico. La única excepción a esta regla será la dispuesta en la Ley de Firma Electrónica que se refiere a las formas de conservación de documentos."]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="676">
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="20" width="518" height="102" uuid="1a24644f-59ad-4777-bf93-670bd8d9f8ec">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Queda expresamente convenido que las operaciones bancarias que se llevan a cabo a través de los medios electrónicos de comunicación, las condiciones y características de dichas operaciones bancarias se regirán siempre y sin excepción alguna, por los términos generales consignados en las condiciones convenidas y/o contratos respectivos de cada operación en particular se celebre, sean los previamente contratados, o los que celebre suscribiendo las condiciones en los documentos electrónicos que se generen por este medio. Cuando se trate de contratos de adhesión, las condiciones contractuales contenidas en los respectivos contratos de cualquier tipo de operación bancaria, y contenidas en documentos electrónicos, corresponderán a aquellos depositados en la Superintendencia del Sistema Financiero."]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="122" width="518" height="159" uuid="d7bb853f-8c6c-4ace-9aa6-cb799153f304">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["La información e instrucciones que el CLIENTE transmita o comunique al BANCO para efectuar sus operaciones bancarias, así como los comprobantes o documentos electrónicos emitidos y transmitidos por el computador central del BANCO, tendrán pleno valor probatorio y fuerza legal para acreditar la operación realizada, en las condiciones determinadas en la Ley de Firma Electrónica, así como los importe de la misma, su naturaleza, así como las características y alcance de sus instrucciones. El BANCO podrá fijar libremente las bases, requisitos y condiciones de operación del servicio, los días y el horario de operación, así como el límite de los retiros o disposiciones de las transferencias o aportaciones, los cuales dará a conocer previamente al CLIENTE. Cuando el método de creación de firma electrónica simple sea a través de una clave de acceso numérica o alfanumérica, el BANCO proporcionará una clave de inicio, e inmediatamente el CLIENTE tendrá la obligación de sustituir su clave o firma electrónica tanto para acceder o ingresar a los sistemas, como aquella que sirva para realizar operaciones bancarias, ya sean monetarias, o confirmar los consentimientos. El CLIENTE reconoce y acepta el carácter personal y confidencial de LA CONTRASEÑA, en las condiciones que más adelante se consignan."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="285" width="485" height="15" uuid="d71d0a4d-c8aa-4b51-915c-b2acd757d3b4">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[5. CONEXION DE LOS EQUIPOS, TECNOLOGIA REQUERIDA Y SISTEMAS ELECTRONICOS.]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="300" width="518" height="376" uuid="b6056a42-e7f4-489b-938b-352b59571be1">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Para poder acceder y utilizar las operaciones bancarias y servicios por medios electrónicos, el CLIENTE deberá contar con acceso a la red Internet para ingresar a los mismos; por su parte, el BANCO permitirá al CLIENTE conectarse a estos a través de la red de Internet, por medio de su computador central, mediante las claves de acceso y firmas electrónicas que al efecto las partes establezcan. Para diferentes medios de acceso móviles el CLIENTE deberá contar con un dispositivo móvil apto para la tecnología requerida en su momento por el BANCO y deberá poseer activo el servicio de telefonía celular, navegación a internet, plan de datos, Wi-Fi o cualquier otro requisito necesario al momento de la aceptación del presente contrato, así como mantener actualizados ante el BANCO los datos básicos necesarios para el suministro del servicio, en especial el número de celular y la cuenta de Correo electrónico. En este sentido, el BANCO no se hace responsable por la suspensión o deshabilitación del servicio por incumplimiento de ésta obligación; toda mejora efectuada al sistema o adición de funcionalidades en el servicio de Banca Móvil, el BANCO actualizará con las herramientas y/ o recursos disponibles. Atendiendo a los diferentes tipos de tecnologías que puedan utilizar los sistemas del BANCO en la actualidad o en el futuro, el CLIENTE deberá estar en disposición para la prestación del servicio de tener la suficiente compatibilidad con los desarrollos del BANCO, por lo tanto, el BANCO no es responsable por la compatibilidad de los equipos del CLIENTE por medio de los cuales se conectará a la Banca por Internet, siendo los únicos requisitos de software el utilizar navegadores de internet que sea compatible con la plataformas utilizadas para los servicios de este contrato, así como tener programa anti-virus y tenerlo actualizado. Para el acceso a la Banca Móvil, el CLIENTE deberá descargar una aplicación para su dispositivo móvil dependiendo de la plataforma que éste utilice, asimismo deberá poseer un teléfono compatible y tener suscrito bajo la modalidad de prepago o post pago el plan de datos, contratado con la empresa de telecomunicaciones que el CLIENTE prefiera. El CLIENTE reconoce desde ahora que todo el software y cualquier tipo de código usado en la página web es propiedad del BANCO y/ o de sus proveedores, y está protegido por leyes nacionales y tratados internacionales sobre la propiedad intelectual. Cualquier reproducción o redistribución está expresamente prohibida por la ley y puede conllevar sanciones civiles y penales. En el futuro el BANCO podrá establecer otros medios de acceso y/o autenticación, tales como: sistemas de identificación biométricos, claves de uso único u otros sistemas y mecanismos de seguridad que el BANCO considere oportunos para su utilización en los presentes servicios. Otros medios de accesos y/o autenticación construidos dentro del sistema, el BANCO los comunicará inmediatamente al CLIENTE y para mantener la seguridad de las transacciones financieras del CLIENTE, éste adquiere el compromiso de aceptar los otros medios de acceso y/ o autenticación, para lo cual será oportunamente capacitado por el BANCO."]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="699">
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="35" width="519" height="58" uuid="537c14d3-55f3-43ac-8c9f-be1b042ce4a6">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Si el CLIENTE no acepta los otros medios de acceso y/o autenticación propuestos por el BANCO, éste podrá dar por caducado este contrato sin responsabilidad, salvo que el CLIENTE suscriba en forma electrónica nota en la que exprese que asume el riesgo por la no aceptación de los otros medios de acceso y/ o autenticación propuestos u otro medio que el BANCO estime conveniente."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="93" width="485" height="15" uuid="8a556ed2-2c79-45e3-8d53-909bf403684e">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[6. PLAZO]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="108" width="518" height="120" uuid="381b980c-5359-4785-a52c-b49e03d6d753">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El presente contrato marco para la celebración de operaciones bancarias a través de medios electrónicos y suscripción de contratos por medio de documentos electrónicos suscritos con firma electrónica tendrá vigencia por tiempo indefinido, y subsistirá aun cuando el CLIENTE ya no posea operaciones bancarias vigentes con el BANCO. Sin embargo, el CLIENTE podrá darlo de baja en cualquier momento, en cuyo caso se deberá dar aviso por escrito o electrónicamente al BANCO con treinta días de anticipación. El BANCO por su parte podrá darlo por terminado en cualquier momento, cuando se vea imposibilitado para la prestación del servicio o cuando exista alguna infracción por mal manejo de las cuentas en base a las causales de terminación establecida en las condiciones convenidas y contratos de las operaciones bancarias y servicios, o por las causales de suspensión o terminación que se expresarán posteriormente."]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="244" width="518" height="153" uuid="0ef41d0f-af97-48cf-a658-d2eb0c4be81b">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Las partes podrán comunicarse y contratar a través del sistema de información programado por el BANCO o bajo su autorización, para que opere automáticamente cuando conste firma electrónica simple o certificada. Se presume recibido el mensaje de datos o confirmación y consentimiento en la fecha y hora que refleje el servidor del BANCO en el comprobante de autorización de la operación, o en el mensaje de datos enviado o recibido por los servidores del BANCO, En el caso de los mensajes de correo electrónico, se entenderá y presumirá recibido, desde el momento que el mensaje ha ingresado al repositorio del destinatario, sin necesidad de acuse electrónico, entendiendo como tal la dirección señalada por el CLIENTE en este documento o en los sistemas del BANCO para tal efecto, dirección que el CLIENTE se obliga a mantener actualizada. Los mensajes de datos a los que se refiere este numeral, seguirán en cuanto al valor probatorio las reglas que establece la Ley de Firma electrónica, es decir que, aceptará prueba en contrario, salvo en el caso del uso de documento electrónico o mensaje de datos UTILIZANDO certificado de firma electrónica, y siempre que esta última no sean impugnada por los casos establecidos en la Ley de Firma Electrónica."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="229" width="485" height="15" uuid="ccd698b5-3418-44c9-b518-7519613029f5">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[7. REGLAS DE RECEPCIÓN Y COMPROBACIÓN DE LOS MENSAJES ELECTRÓNICOS. ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="398" width="485" height="15" uuid="ceadc9b3-ba20-45d8-b39e-083f91248fd6">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[8. RESPONSABILIDADES.A) RESPONSABILIDADES DEL BANCO. ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="413" width="519" height="271" uuid="213bf8e6-50db-43a7-9454-6f87412eb013"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[El BANCO es responsable de: 1) Mantener funcionando los sistemas que posea para la prestación de los diferentes operaciones bancarias y servicios que por medio electrónico pondrá a disposición, a fin de ofrecerle la mayor disposición de tiempo al CLIENTE por este mecanismo; no obstante en ningún caso el BANCO será responsable de algún daño, incluyendo sin límite, daños, pérdidas, gastos directos, indirectos, inherentes o consecuentes que surjan en relación con el sitio web o la página de internet o de las operaciones bancarias y servicios que por algún motivo técnico no se puedan prestar, atendiendo a que cualquier tipo de falla o suspensión temporal de los servicios pueden ser sustituidos o coordinados por medios físicos. Por lo tanto, el uso o imposibilidad de uso por alguna de las partes, o en relación con cualquier falla en el rendimiento, error, omisión, interrupción, defecto, demora en la operación o transmisión, virus en la computadora o falla de sistema o línea tampoco hará responsable al BANCO. Es entendido que algunos procesos por medios electrónicos en línea, podrán realizarse por medio de procesos denominados "batch", es decir procesamiento de datos por lotes, que se van actualizando de tiempo en tiempo, y no necesariamente en tiempo real. 2) Garantizar la seguridad de la infraestructura tecnológica para brindar el servicio, tanto en las instalaciones, en sus sistemas y en sus procesos lógicos y físicos. 3) Garantizar la continuidad del servicio en niveles de alta disponibilidad, salvo casos fortuitos o de fuerza mayor. En todo caso el BANCO comunicará oportunamente en los medios que disponga. 4) Del funcionamiento adecuado de los sistemas tecnológicos y de gestión del CLIENTE que son requeridos para brindar el servicio de Banca a través de medios electrónicos, no así del proceso posterior de envío de información hasta el CLIENTE cuando esto no dependa del BANCO sino de los medios de acceso del cliente. 5) Atender Consultas que el CLIENTE tenga sobre la operatividad de procesos a través de medios electrónicos, siempre y cuando estas correspondan a los procesos operativos de los cuales el BANCO es responsable. 6) Prestar los servicios dentro de los límites bajo su control; las situaciones ajenas al BANCO que le imposibiliten brindar el servicio le excluyen de esta obligación.]]></text>
+			</staticText>
+		</band>
+		<band height="699" splitType="Stretch">
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="34" width="518" height="156" uuid="0131dc78-4fd7-456b-b79a-ba463138e7eb">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["7) Poner a disposición del CLIENTE en la página web un folleto electrónico de seguridad relacionado al uso de canales electrónicos, en caso que el CLIENTE lo desee en físico, podrá solicitarlo en el BANCO en cualquiera de las agencias de todo el país. 8) Probar por medio de Estados de Cuenta físicos o electrónicos, los saldos de las cuentas corrientes y/ o de ahorros, así como pagos, comprobantes de autorización y saldos de sus operaciones bancarias. 9) Respaldar y verificar las operaciones bancarias realizadas por el CLIENTE a través de sus sistemas. 10) Atender reclamos por inconsistencias o anomalías en las cuentas del CLIENTE en un período no mayor a cuarenta y cinco (45) días hábiles posteriores a la fecha de la operación, pasado este período la operación se presume aceptada como bien efectuada salvo si existiere caso fortuito o fuerza mayor que no permitiese la atención del reclamo dentro del plazo establecido, lo anterior sin perjuicio de los reclamos mediante la vía administrativa y/o judicial. El BANCO no asume ninguna responsabilidad por los inconvenientes que el CLIENTE tuviera con el equipo, hardware y proveedor utilizado para acceder a este servicio. Asimismo, el BANCO podrá notificar al CLIENTE los errores que notare en la verificación y hacer las correcciones que a su juicio sean necesarias o convenientes realizar."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="190" width="485" height="15" uuid="81bcf2d8-04d7-4762-b4cf-00a6e7253fba">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[B) RESPONSABILIDADES DEL CLIENTE.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="205" width="519" height="467" uuid="038018ac-401f-41e0-a91c-8f064fee5918"/>
+				<textElement textAlignment="Justified"/>
+				<text><![CDATA[1) El CLIENTE acepta que la información e instrucciones que él mismo transmita o comunique al BANCO mediante mecanismos electrónicos, tendrán pleno valor probatorio y fuerza legal para acreditar la operación realizada, cuando sea suscrito con firma electrónica simple o certificada, en las condiciones establecidas por la Ley de firma Electrónica, y en consecuencia reconoce el principio de no repudio a las operaciones bancarias realizadas a través de medios electrónicos, salvo que se determine judicialmente la existencia de un fraude. Lo anterior, no obsta, que en caso el BANCO advierta un fraude que transgreda los derechos de los Consumidores este proceda a resolverlo directamente por medio del sistema de atención al cliente según se detalla en la cláusula anterior en el número 10); 2) El CLIENTE asume la responsabilidad por el uso indebido o inadecuado del sistema, que no sea parte del Sistema tecnológico y de gestión o responsabilidad del  Banco demostradas judicialmente, por lo tanto el CLIENTE se hace cargo de todos los daños y perjuicios correspondientes sin que ello obste a la facultad del BANCO para actualizar, suspender y/o interrumpir el servicio, por razones de seguridad del mismo cliente y protección al servicio, en situaciones tales como los casos de: phishing, préstamo de claves a terceros, violación o robos de sus claves, etcétera; 3) El CLIENTE se obliga a no realizar procedimientos informáticos, con la intención de dañar, modificar, interrumpir, o desactivar los sistemas del BANCO, o los procesos de funcionamiento de los sistemas, utilizando mecanismos como virus, bombas informáticas, troyanos, etcétera. 4) Ocurrida una interrupción por cualquier causa, el CLIENTE siempre tendrá la alternativa de solicitar la información u ordenar las transacciones requeridas mediante los medios tradicionales en las sucursales del BANCO. 5) Es responsabilidad exclusiva del CLIENTE elegir las empresas de servicios de internet y telefonía celular que le resulten confiables para permitirle acceder al servicio y recibir mensajes de texto y/o correo electrónico. 6) Es responsabilidad del CLIENTE el descargar la aplicación y las actualizaciones que se den en el futuro así como el uso y consumo del plan de datos requeridos para tal efecto. 7) El CLIENTE es responsable de contar con el espacio suficiente en memoria del dispositivo para almacenar la aplicación y sus actualizaciones. 8) El CLIENTE es responsable de gestionar de forma personal a través de los medios que el BANCO ponga a disposición, la asignación y creación de los códigos personales, firmas electrónicas simples, o contraseñas. En caso el BANCO requiera para algunas transacciones el uso de firma electrónica certificada, el CLIENTE será responsable de contratar con un proveedor de firma electrónica autorizado por la entidad supervisora local correspondiente, los servicios de asignación de un certificado de firma electrónica, de pagar por dichos servicios y de mantener al día el pago de dichos servicios para evitar el rechazo de una operación a través de estos medios; así como de proporcionar a dichas entidades la información necesaria veraz, actualizada y oportuna. 9) El CLIENTE se obliga a reportar inmediatamente al BANCO, por medio de sus distintos canales electrónicos, el robo o extravío de su clave o PIN o firma electrónica asignada; 10) El CLIENTE se compromete a notificar inmediatamente al BANCO en caso de robo o extravío del dispositivo móvil cuyo número se encuentre adscrito al presente servicio, a fin de proceder a su suspensión, o en todo caso, a su cambio a otro número de telefonía celular que a éstos efectos indique el CLIENTE, de forma tal que el BANCO no se hace responsable por la información a la cual pudiesen acceder terceras personas en virtud del incumplimiento de esta obligación. 11) El CLIENTE se obliga a complementar y suscribir electrónicamente el formulario" Transacciones en Efectivo" cuando efectúe operaciones bancarias por los montos establecidos en la Ley Contra el Lavado de Dinero y de Activos, para dar cumplimiento al artículo 13 de dicha ley. ]]></text>
+			</staticText>
+		</band>
+		<band height="699" splitType="Stretch">
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="36" width="518" height="207" uuid="6e1c9e82-73ac-4737-870f-934fbd3b3aaa">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["12) El CLIENTE se compromete a brindar toda la información que se le requiera sobre su identidad, datos personales y sobre la actividad económica a la que se dedica, la procedencia o destino de los fondos transferidos en cualquier tipo de cuenta o cualquier otra información, en cumplimiento al artículo 10 de la Ley contra el Lavado de Dinero y Activos. 13) El CLIENTE se obliga a no realizar operaciones o transacciones indebidas que violen la legislación salvadoreña y a la buena práctica mercantil bancaria nacional e internacional. 14) El CLIENTE es responsable de dar aviso escrito o electrónico al BANCO de cualquier cambio de dirección postal o electrónica, en caso de omitir dicho aviso, tendrá por buenas y válidas las notificaciones que se le hagan en la dirección indicada en los registros del BANCO. 15) El CLIENTE deberá registrar en el BANCO su domicilio, teléfonos fijos, móvil y dirección, tanto física como de correo electrónico, y deberá notificar por escrito todo cambio de los mismos. Las notificaciones y correspondencia remitidas a tales direcciones por el BANCO, tendrán plena validez. 16) El CLIENTE deberá mantener su información y datos personales actualizados y veraces al menos anualmente o cada vez que sean sustituidos o modificados. El incumplimiento de esta obligación dará derecho al BANCO para cancelar los contratos y demás operaciones bancarias sin que se genere indemnización alguna en beneficio del CLIENTE. 17) El CLIENTE reconoce que el uso de sus dispositivos y de la red de comunicación operada por terceros exime de responsabilidad al BANCO respecto de los errores o fallas de comunicación o conectividad que puedan producirse respecto de la eficacia de sus operaciones."]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="259" width="518" height="105" uuid="c753d634-4b3c-41a9-b213-87d32e058699">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El CLIENTE se obliga a proporcionar toda la información y datos personales y de historial crediticio que el Banco requiera, y a que dicha información sea veraz y actualizada. Por su parte el Banco se obliga a dar cumplimiento a las obligaciones determinadas en la Ley de Protección al consumidor, su reglamento, normativa de la Superintendencia del sistema Financiero y Ley de regulación de los servicios de información sobre el historial de crédito de las personas, Ley de Firma Electrónica y su reglamento así como normativa aplicable, con la obligación de dar el adecuado tratamiento a los datos personales y de historial crediticio, en las condiciones de la finalidad para la cual el CLIENTE ha autorizado en el formulario individual suscrito de forma separada para las transacciones bancarias realizadas con el BANCO."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="244" width="485" height="15" uuid="ab910b39-e18b-4505-aeb2-e71dd3442c85">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[9. PROTECCION DE DATOS DE CARÁCTER PERSONAL Y DE HISTORIAL CREDITICIO. ]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="379" width="518" height="307" uuid="9b2ce5fc-5c5a-4d6c-ba64-bd0c5d6ced13">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El BANCO prestará los servicios amparados por medio de este contrato, siempre que le sean solicitados por el medio previsto, en los días y horas que el propio BANCO establezca al efecto. El BANCO no estará obligado a prestar El Servicio en los siguientes casos: a) Cuando la información transmitida sea insuficiente, inexacta, errónea, incompleta, etc.; b) Cuando LAS CUENTAS u operaciones bancarias y servicios no se encuentren dados de alta para ser suscritos en forma electrónica, o bien se encuentren canceladas aun cuando no hubieren sido dadas de baja en El Servicio; c) Cuando no se pudieren efectuar las transacciones debido a que en LAS CUENTAS no se mantengan fondos disponibles suficientes o bien cuando LAS CUENTAS no tengan saldo a su favor; d) Por causa de caso fortuito o fuerza mayor, o por Cualquier causa ajena al control del BANCO; e) No obstante la obligación del BANCO a dar fiel Cumplimiento a lo regulado en el artículo 70 de la Ley de Bancos, si el BANCO se viera obligado a realizar suspensiones temporales del servicio físicos o electrónicos por razones de mantenimiento o mejoras al servicio las mismas serán notificadas oportunamente según sea predecible el evento que motiva la suspensión. También el BANCO podrá suspender el servicio de forma temporal por motivos de fuerza mayor y caso fortuito. f) El BANCO podría suspender el servicio a través de medios electrónicos con aquellos CLIENTES que infrinjan estos Términos y condiciones o cualquiera de las restantes normas de gestión vigentes para las operaciones bancarias y servicios del BANCO, o incumplan una o varias condiciones convenidas de las operaciones bancarias y servicios celebrados individualmente con el BANCO, que forma parte de la incorporación a este Contrato marco; g) La suspensión de una o varias operaciones bancarias y servicios individual o conjuntamente con otros, en forma definitiva, puede ser decidida por el BANCO y será Comunicada previa y oportunamente a sus CLIENTES, restando así cualquier tipo de responsabilidad al BANCO por los daños y perjuicios que la suspensión entrañe. La terminación de las operaciones bancarias y servicios que implique la terminación del presente contrato, será comunicada previamente con al menos 30 días de anticipación. Sin embargo, el plazo anterior no será aplicable en los casos que la terminación sea por uso indebido por parte del CLIENTE cuando este actúe contra las leyes, reglamentos y/o normas relativas contra el lavado de dinero, en cuyo caso la suspensión será inmediata a su desvinculación con el BANCO."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="364" width="485" height="15" uuid="dd199549-a3e6-417c-bde4-caf5ab833043">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[10. CONDICIONES Y SUSPENSIÓN PARA LAS PRESTACIONES DEL SERVICIO. ]]></text>
+			</staticText>
+		</band>
+		<band height="699">
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="167" width="518" height="93" uuid="bc352a60-2b80-48bf-95d1-61e8cc3014e9">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["a) Se entiende que una actualización de versión es una mejora técnica y/o visual del servicio prestado al CLIENTE, en tal sentido por dicha actualización el CLIENTE no incurrirá en costo por el uso de los canales de servicios a través de medios electrónicos. b) En caso que el BANCO tenga conocimiento por cualquier medio que alguna de las funciones disponibles en estos servicios ha sido utilizada violando las normas internas del BANCO o la Ley Contra el Lavado de Dinero y de Activos y reglamentos establecidos para operaciones bancarias y servicios, podrán las mismas ser suspendidas o restringidas unilateralmente a opción del BANCO, sin necesidad de notificación previa y sin ninguna responsabilidad de su parte."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="152" width="485" height="15" uuid="5657e257-f0a2-4242-a657-cabbba8a7291">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[11. ACTUALIZACIÓN DE VERSIONES E INTERRUPCIÓN DEL SERVICIO. ]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="36" width="518" height="116" uuid="e04a48c2-1932-4fff-b3e2-da32a7a56f94">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["h) Las suspensiones temporales o definitivas que realice el operador de telefonía celular contratada por el CLIENTE de su servicio de mensajes de texto, o bien el proveedor de servicios de internet, o bien las realizadas por cualquier otra empresa responsable de transmitir la información proveniente de cualquiera de los servicios prestados a través de medios electrónicos utilizando firma electrónica en cualquiera de sus modalidades; no son competencia del BANCO, ya que las mismas dependen de las políticas de gestión de tales empresas; i) El uso de las operaciones bancarias y servicios a través de medios electrónicos no son obligatorios, aun cuando esté incorporado en el presente contrato. j) Cada servicio prestado por medios electrónicos es ofrecido dentro de estos mismos términos y condiciones, los cuales el CLIENTE acepta al incorporarse por primera vez al servicio o renovar la suscripción que haya anulado."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="260" width="485" height="15" uuid="87edc2f2-df76-4077-8b92-d7c33012340c">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[12. CAUSAS DE TERMINACION Y CADUCIDAD DEL CONTRATO. ]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="275" width="518" height="38" uuid="bc00b31d-7eb7-4b29-830e-598fa514d4d0">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El plazo del presente contrato podrá darse por terminar en cualquier momento: a) Por mutuo acuerdo; b) a opción de cualquiera de las partes previa notificación a la otra por los medios acordados conforme a este contrato."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="312" width="485" height="15" uuid="fac2d6d8-0dc0-4fed-97f9-d189daafb1ae">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[13. CONFIDENCIALIDAD. ]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="327" width="518" height="80" uuid="f46bc5a9-498b-4090-b744-4d63bd5c0cb4">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified">
+					<font isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["El CLIENTE para todos los efectos legales a que haya lugar, expresamente reconoce y acepta el carácter personal e intransferible del uso de sus mecanismos de identificación y autentificación por medio de firma electrónica, así como su confidencialidad. En caso de que el CLIENTE tenga conocimiento o crea que ha habido cualquier violación de la seguridad tales como el robo o el uso no autorizado de mecanismos electrónicos de identificación deberá de notificarlo inmediatamente al área que para tales efectos designe el BANCO, para bloquear el acceso con esa CONTRASEÑA. Dicha confidencialidad será de exclusiva responsabilidad del cliente."]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="422" width="518" height="108" uuid="fd33657d-e4f2-4b21-9871-ab7bb80bc7da">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified">
+					<font isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Es entendido que por el carácter electrónico de las operaciones bancarias y servicios amparados y suscritos por cualquier mecanismo de firma electrónica ésta sustituirá la firma autógrafa del CLIENTE, por tanto, toda la información u operaciones bancarias derivadas del uso de esta identificación electrónica secreta se entenderá que ha sido firmada, aceptada y autorizada en forma legítima por el CLIENTE, con su expreso consentimiento puro y simple, siendo necesaria la constancia emitida por la bitácora o registros electrónicos del BANCO, como prueba suficiente para demostrar y comprobar la existencia de toda las operaciones bancarias y servicios derivadas de este contrato y las condiciones convenidas que celebre por este medio, salvo prueba en contrario en los casos establecidos por la Ley de Firma Electrónica y en el caso de firma electrónica certificada."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="407" width="485" height="15" uuid="e1d39312-22b1-4820-be3a-2e1f741d6cc3">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[VALIDEZ Y USO DE FIRMA ELECTRÓNICA. ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="530" width="485" height="15" uuid="8b7fa6ad-bcf5-455d-a506-7216782495ab">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[PRIVACIDAD Y RESPONSABILIDAD DEL USO DE LOS MECANISMOS DE FIRMA ELECTRÓNICA.]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="545" width="518" height="116" uuid="a3e52848-cc44-490b-8b9d-b83b136ae749">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified">
+					<font isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["a) los mecanismos de firma electrónica generada y/o contratada es propiedad del CLIENTE e intransferible, por lo que podrá cambiado cuantas veces lo considere necesario, ya que es individual, Confidencial y de uso exclusivo del CLIENTE. b) Será única y absoluta responsabilidad del CLIENTE la custodia, confidencialidad y buen uso de los mecanismos de firma electrónica que utilice. c) Toda transacción que se efectúe utilizando esta firma electrónica en las condiciones establecidas en la Ley de Firma electrónica se entenderá que la ha autorizado y por tanto consentido por el CLIENTE; en tal sentido, cualquier mal uso que haga de este código es responsabilidad del CLIENTE. d) En caso de bloqueo del usuario, se podrá activar este y cambiar los mecanismos de firma electrónica por medio de canales electrónicos o medios materiales que el BANCO designe y con las medidas de seguridad que fueran oportunas."]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="699">
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="49" width="518" height="70" uuid="dab9a8e1-428e-4f8d-9781-0279bd7d9232">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified">
+					<font isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Se considera que el CLIENTE manifiesta expresamente su consentimiento y voluntad de aceptar los términos y condiciones del presente contrato marco para la celebración de operaciones bancarias y servicios electrónicos con firma electrónica, condiciones establecidos por el BANCO y de Cada una de las operaciones bancarias que realice al amparo del mismo, al suscribir documentos con cualquiera de los mecanismos de firma electrónica que utilice con el BANCO."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="34" width="485" height="15" uuid="7ee29a28-91f9-4b02-9210-4a7118044220">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[14. ACEPTACION DE TERMINOS Y CONDICIONES. ]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="134" width="518" height="85" uuid="6ace66f1-f77c-42bc-a67a-efda8b18b85c">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified">
+					<font isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["El CLIENTE reconoce que el BANCO es el único y exclusivo titular o licenciatario de los derechos de dominio, propiedad intelectual e industrial que se contengan en los sistemas, por lo que por ningún motivo podrá copiar o modificar los mismos, ni será considerado licenciatario o cesionario respecto de ellos y sólo podrá utilizados en los términos y condiciones pactados en el presente contrato marco, o en los contratos y demás operaciones bancarias y servicios previamente celebrados, debiendo guardar en todo momento la confidencialidad respecto de cualquier información a que en su caso tenga acceso con motivo del uso de los mismos."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="119" width="485" height="15" uuid="ef04b3f0-1492-4266-ab76-c5b70f0b213e">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[15. PROPIEDAD INTELECTUAL. ]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="234" width="518" height="44" uuid="9438b9f2-7a93-4993-a41c-9b624dac2e34">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified">
+					<font isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["El CLIENTE no podrá ceder o transmitir los derechos u obligaciones derivada de los servicios solicitados amparados en el contrato respectivo sin autorización expresa, por escrito y emitida por el representante legal o Apoderado Legal del BANCO."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="219" width="485" height="15" uuid="dd991ef6-9396-4e37-9e2f-2c8e22bca266">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[16. CESION.]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="292" width="518" height="65" uuid="dba5b233-7d68-4101-8274-d0f6843cd886">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified">
+					<font isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Para todo lo no previsto en el presente instrumento se estará en lo   conducente a las estipulaciones de aquellos contratos y demás operaciones bancarias que el BANCO tenga celebrados con el cliente, relacionados con las operaciones bancarias que se realicen a través de medios electrónicos, y subsidiariamente a la Ley de Firma Electrónica y su reglamento."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="277" width="485" height="15" uuid="c65d28ee-4b98-432e-8f38-daa4deaed463">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[17. CASOS NO PREVISTOS. ]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="372" width="518" height="76" uuid="9f898935-f502-4fe3-aa87-3d9aac41403e">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified">
+					<font isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["El BANCO se reserva el derecho de aprobación de afiliación y activación de este contrato, sobre la base de la aplicación de la normativa y políticas correspondientes al conocimiento del cliente, operaciones inusuales o sospechosas, y en general cuando no reúna los requisitos establecidos por el marco legal vigente, o si se sospecha la posibilidad de estar comprometida la comunicación o tratarse de fraude electrónico, u otra consideración que el BANCO establezca con el afán de protección del CLIENTE y/o su información."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="357" width="485" height="15" uuid="44ccc1a4-b0cf-4b07-bf4e-706534fc3e25">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[18. DERECHO DE APROBACIÓN Y CONTRATACIÓN DE LOS SERVICIOS. ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="449" width="271" height="15" uuid="a4361e88-7b7a-49de-9e11-0deb15ef72fe">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[19. NOTIFICACIONES.]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="78" y="464" width="519" height="120" uuid="92126266-a08f-4fa0-8aac-042362d572a9">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Las partes acuerdan que los avisos y notificaciones entre las partes referente a los contratos, las operaciones bancarias y servicios celebrados por medios electrónicos, podrán realizarse y se entenderán válidas por medio de mensajes de datos, entendiendo como tal correos electrónicos, señalando cada parte los siguientes: el CLIENTE únicamente a la dirección electrónica: " + $P{pCorreoCliente} + " y el BANCO se reserva el derecho de recibirla alternativamente por medio del portal del BANCO o por medio electrónico a la dirección: WWW.BANCOAGRICOLA.COM. Todas las comunicaciones electrónicas por medio de mensajes de datos, deberán para efectos de prueba ser archivadas o conservados electrónicamente de forma propia, o a través de proveedores de servicios de almacenamiento. Se entenderá recibida el mensaje de datos o notificación desde el momento (fecha y hora) que es ingresado al repositorio de cada parte sin necesidad de acuse electrónico."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="583" width="519" height="15" uuid="c1d8bffc-ad44-4d79-9d5b-18e0eed80107">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="true"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[20. DOMICILIO DE CELEBRACIÓN DEL CONTRATO Y JURISDICCIÓN.]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true" isBlankWhenNull="false">
+				<reportElement x="78" y="598" width="519" height="101" uuid="09afe541-522e-4bf2-918e-8d44c53f317a"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Para todos los efectos legales de los contratos, operaciones bancarias y servicios que celebre el CLIENTE con el BANCO a través de medios electrónicos, se entenderá como fecha y hora de celebración la definida por los servidores del BANCO en caso de utilizar firma electrónica simple, y en caso de firma electrónica Certificada, la fecha y hora de recibido definida en el Certificado electrónico de firma electrónica; y como domicilio de celebración del Contrato y demás operaciones bancarias, independientemente del domicilio o ubicación del CLIENTE, incluyendo el presente, el de la ciudad de "+$P{pDomicilioFirma}+", departamento de "+ $P{pDomicilioFirma}+" de República de El Salvador, sometiéndose a la jurisdicción y competencia de cuyos tribunales expresamente se someten."]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="699">
+			<textField isStretchWithOverflow="true" isBlankWhenNull="false">
+				<reportElement x="78" y="34" width="519" height="79" uuid="94743833-56ac-4f76-8106-21e2a81bfdc2"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Previo a la suscripción de este contrato, El CLIENTE declara, que ha leído, comprende, conoce y acepta las implicaciones y los efectos legales de este contrato. los cuales le han sido debidamente explicados por el Banco. En fe de lo anterior firmamos el presente documento en la ciudad de " + $P{pDomicilioFirma} + ", el día " + $P{pDiaContrato}.toString() + " de " + $P{pMesContrato}.toString()+ " del " + $P{pAnioContrato}.toString()]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" positionType="Float" x="78" y="383" width="255" height="93" uuid="f53dd3bb-d5f6-4962-9562-907e1e8c9882"/>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif"/>
+				</textElement>
+				<textFieldExpression><![CDATA[(
+    $P{pTipoFirma}.equalsIgnoreCase("F")  ?
+    	"" :
+    $P{pTipoFirma}.equalsIgnoreCase("E") && $P{pFirmado}.equalsIgnoreCase("N") ?
+    	("Firmado electrónicamente por:\n" +
+		"Documento de Identidad:\n"+
+		"Fecha:\n" +
+		"Direccion: ") :
+    $P{pTipoFirma}.equalsIgnoreCase("E") && $P{pFirmado}.equalsIgnoreCase("Y") ?
+    	("Firmado electrónicamente por:\n" +
+		"Nombre: " + $P{pNombreCliente}+"\n" +
+		"Documento de Identidad: "+($P{pDuiCliente} != null ? $P{pDuiCliente} : $P{pNumOtroDoc} != null ? $P{pNumOtroDoc} : $P{pCarnetResCliente})+ "\n"+
+		$P{pIdDoc}+ "\n" +
+		"Fecha: " + $P{pFechaFirma} + "\n" +
+		"Direccion: " + $P{pDireccionCliente}) : ""
+)]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement key="line" x="78" y="478" width="255" height="1" uuid="49b379c1-c64c-4ac2-b8ab-a8a353d2b43a">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+			</line>
+			<staticText>
+				<reportElement key="staticText" x="148" y="479" width="100" height="20" uuid="62314a01-4361-4eb5-97da-3ff8bd46fcbd"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif"/>
+				</textElement>
+				<text><![CDATA[CLIENTE]]></text>
+			</staticText>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="77" y="237" width="254" height="97" uuid="077cfd2a-9557-4ce4-80ef-b7f88bba57e5"/>
+				<textElement verticalAlignment="Bottom"/>
+				<textFieldExpression><![CDATA[(
+    $P{pTipoFirma}.equalsIgnoreCase("F") ?
+    	"" :
+    $P{pTipoFirma}.equalsIgnoreCase("E") && $P{pFirmado}.equalsIgnoreCase("N") ?
+    	("Firmado electrónicamente por:\n" +
+		"Apoderado Especial"+ "\n" +
+		"Documento de Identidad:\n"+
+		"Fecha:\n" +
+		"Direccion: ") :
+    $P{pTipoFirma}.equalsIgnoreCase("E") && $P{pFirmado}.equalsIgnoreCase("Y") ?
+    	("Firmado electrónicamente por:\n" +
+		"Nombre: " + $P{pNombreApoderado}+"\n" +
+		"Documento de Identidad: "+$P{pDuiApoderado}+ "\n"+
+		$P{pIdDoc}+ "\n" +
+		"Fecha: " + $P{pFechaFirma} + "\n" +
+		"Direccion: " + $P{pDireccionApoderado}) : ""
+)]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement key="line" x="77" y="336" width="255" height="1" uuid="416b83dc-b670-47c4-8871-1ea66e1c3276">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+			</line>
+			<staticText>
+				<reportElement key="staticText" x="133" y="337" width="140" height="20" uuid="3a0ed7f0-731e-49e9-90f2-4d9c16a73de1"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif"/>
+				</textElement>
+				<text><![CDATA[APODERADO BANCO]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="77" y="159" width="121" height="20" uuid="443950c6-18da-485a-a078-b365dc6c0d79"/>
+				<textElement textAlignment="Center">
+					<font isUnderline="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pFechaFirma}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="76" y="169" width="149" height="44" uuid="3d0058fe-61f0-4deb-9f85-f4d3a0845d84"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[_______________________
+                Fecha]]></text>
+			</staticText>
+		</band>
+	</detail>
+	<pageFooter>
+		<band height="30">
+			<staticText>
+				<reportElement x="60" y="4" width="550" height="26" uuid="84cd634d-59ed-47aa-8c7b-01ed8837491a">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="8"/>
+				</textElement>
+				<text><![CDATA[El modelo del presente contrato ha sido depositado en la Superintendencia del Sistema Financiero en fecha 14 de octubre de 2016, en cumplimiento a lo establecido en el artículo 22 de la Ley de Protección al Consumidor y el artículo 32 de su Reglamento.]]></text>
+			</staticText>
+		</band>
+	</pageFooter>
+</jasperReport>

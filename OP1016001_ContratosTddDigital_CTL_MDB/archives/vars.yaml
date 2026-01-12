@@ -1,0 +1,23 @@
+dev:
+  internos:
+    mqgateway:
+      sshEndpoint: "ssh-IibInternos-dev"
+      clusterName: "$(cluster)"
+      queueManager: "$(gatewayQM)"
+      enabled: true
+
+qa:
+  internos:
+    mqgateway:
+      sshEndpoint: "ssh-IibInternos-qa"
+      clusterName: "$(cluster)"
+      queueManager: "$(gatewayQM)"
+      enabled: true
+
+prod:
+  internos:
+    mqgateway:
+      sshEndpoint: "ssh-IibSaasGW1-03-prod"
+      clusterName: "$(cluster)"
+      queueManager: "$(gatewayQM)"
+      enabled: true

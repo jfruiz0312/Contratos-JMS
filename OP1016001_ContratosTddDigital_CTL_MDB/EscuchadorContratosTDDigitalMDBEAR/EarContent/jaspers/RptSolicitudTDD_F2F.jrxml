@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="RptSolicitudTDD_F2F" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="e80eac8b-ebab-486c-8f01-47751598e611">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="pIdTransaccion" class="java.lang.String"/>
+	<parameter name="pNumeroSolicitud" class="java.lang.String"/>
+	<parameter name="pNumeroUnico" class="java.lang.String"/>
+	<parameter name="pNombreCliente" class="java.lang.String"/>
+	<parameter name="pTipoDocumento" class="java.lang.String"/>
+	<parameter name="pNumeroDocumento" class="java.lang.String"/>
+	<parameter name="pTipoMedioDePago" class="java.lang.String"/>
+	<parameter name="pNumeroCuenta" class="java.lang.String"/>
+	<parameter name="pCategoriaTarjeta" class="java.lang.String"/>
+	<parameter name="pNombreClienteEnTarjeta" class="java.lang.String"/>
+	<parameter name="pNumeroTarjeta" class="java.lang.String"/>
+	<parameter name="pNombreClienteEnTarjetaAD1" class="java.lang.String"/>
+	<parameter name="pNombreClienteEnTarjetaAD2" class="java.lang.String"/>
+	<parameter name="pNombreClienteEnTarjetaAD3" class="java.lang.String"/>
+	<parameter name="pNombreClienteEnTarjetaAD4" class="java.lang.String"/>
+	<parameter name="pNumeroTarjetaAD1" class="java.lang.String"/>
+	<parameter name="pNumeroTarjetaAD2" class="java.lang.String"/>
+	<parameter name="pNumeroTarjetaAD3" class="java.lang.String"/>
+	<parameter name="pNumeroTarjetaAD4" class="java.lang.String"/>
+	<parameter name="pNombreClienteAD1" class="java.lang.String"/>
+	<parameter name="pNombreClienteAD2" class="java.lang.String"/>
+	<parameter name="pNombreClienteAD3" class="java.lang.String"/>
+	<parameter name="pNombreClienteAD4" class="java.lang.String"/>
+	<parameter name="pNumeroDocumentoAD1" class="java.lang.String"/>
+	<parameter name="pNumeroDocumentoAD2" class="java.lang.String"/>
+	<parameter name="pNumeroDocumentoAD3" class="java.lang.String"/>
+	<parameter name="pNumeroDocumentoAD4" class="java.lang.String"/>
+	<parameter name="pNumeroCuentaAD1" class="java.lang.String"/>
+	<parameter name="pNumeroCuentaAD2" class="java.lang.String"/>
+	<parameter name="pNumeroCuentaAD3" class="java.lang.String"/>
+	<parameter name="pNumeroCuentaAD4" class="java.lang.String"/>
+	<parameter name="pUsuarioSistema" class="java.lang.String"/>
+	<parameter name="pFirmado" class="java.lang.String"/>
+	<parameter name="pTipoFirma" class="java.lang.String"/>
+	<parameter name="pDireccionCliente" class="java.lang.String"/>
+	<parameter name="pFechaFirma" class="java.lang.String"/>
+	<parameter name="pIddoc" class="java.lang.String"/>
+	<parameter name="pNombreApoderado" class="java.lang.String"/>
+	<parameter name="pNumeroDocumentoApoderado" class="java.lang.String"/>
+	<parameter name="pDireccionAgencia" class="java.lang.String"/>
+	<parameter name="pDirApoderadoBanco" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="83" splitType="Stretch">
+			<image>
+				<reportElement x="0" y="0" width="118" height="38" isPrintInFirstWholeBand="true" uuid="3813d6c9-c20f-484e-9aed-87d6f5488a20"/>
+				<imageExpression><![CDATA["imagenes/logo_BA01.gif"]]></imageExpression>
+			</image>
+			<textField>
+				<reportElement key="staticText" x="0" y="68" width="554" height="15" forecolor="#000000" uuid="918982c9-d23e-4e04-919c-60c989c7d1f8">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Center" markup="none">
+					<font fontName="SansSerif" size="10" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["SOLICITUD DE TARJETA DE DÉBITO O DISPOSITIVO COMO MEDIO DE PAGO"]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement key="staticText" x="0" y="53" width="540" height="15" forecolor="#000000" uuid="ae0e6c87-0c25-417f-8e4d-b901cabbaead">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Right" markup="none">
+					<font fontName="SansSerif" size="10" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["No. Unico " + $P{pNumeroUnico}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement key="staticText" x="280" y="38" width="260" height="15" forecolor="#000000" uuid="d4b8d81c-a08b-416a-9634-cd1eae74671f">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Right" markup="none">
+					<font fontName="SansSerif" size="10" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["NUMERO DE SOLICITUD " + $P{pNumeroSolicitud}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement key="staticText" x="30" y="38" width="250" height="15" forecolor="#000000" uuid="31fd5592-e783-4604-842b-4c313bad1f22"/>
+				<textElement textAlignment="Left" markup="none">
+					<font fontName="SansSerif" size="10" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["ID DE TRANSACCION " + $P{pIdTransaccion}]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="60" splitType="Stretch">
+			<textField>
+				<reportElement x="1" y="0" width="553" height="60" uuid="ff736bb0-1849-4c6d-ae83-1795cdaf44ad">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="10" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["El Banco Agrícola, Sociedad Anónima y "+ $P{pNombreCliente}+", con "+(($P{pTipoDocumento}.equals("DUI") ) ? ("Documento Unico de Identidad"):("Carnet Centroamericano Residente"))+" No. "+$P{pNumeroDocumento}+", en adelante el 'Cliente' han celebrado un contrato para el uso de tarjeta de débito donde se encuentran descritos los servicios a los que tendrá acceso y en consecuencia este último solicita una tarjeta de débito o dispositivo como medio de pago según el siguiente detalle:"]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band splitType="Stretch"/>
+	</columnHeader>
+	<detail>
+		<band height="633" splitType="Stretch">
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
+			<rectangle radius="10">
+				<reportElement x="1" y="0" width="553" height="30" uuid="eb5b65a2-c11c-462f-9097-4f3257ce6865">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="1" y="0" width="160" height="20" forecolor="#000000" backcolor="#BFBFBF" uuid="04471b97-6583-4cd6-b644-967f5e74305b">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="1" y="3" width="160" height="15" uuid="a864012a-40da-4a0a-bcb8-641c707b528a">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement>
+					<font fontName="SansSerif"/>
+					<paragraph tabStopWidth="40"/>
+				</textElement>
+				<text><![CDATA[   1. TIPO DE MEDIO DE PAGO]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="180" y="6" width="351" height="19" uuid="e49f30ed-f43a-4d16-b8ed-d1f911bab22d"/>
+				<textElement>
+					<font fontName="SansSerif" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pTipoMedioDePago}]]></textFieldExpression>
+			</textField>
+			<rectangle radius="10">
+				<reportElement x="1" y="33" width="553" height="55" uuid="6de4d4b5-1bf4-44c8-be37-bfa53df51c23">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="1" y="33" width="160" height="20" forecolor="#000000" backcolor="#BFBFBF" uuid="973f0900-336e-4bc4-b691-49a56adba89f">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="1" y="36" width="160" height="15" uuid="0203929a-7f41-461d-a9aa-1f4d24743687">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement>
+					<paragraph tabStopWidth="40"/>
+				</textElement>
+				<text><![CDATA[   2. CUENTA A VINCULAR]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="4" y="56" width="550" height="30" uuid="80124dea-4cf0-4c11-8a0c-3cbf72011cb4">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement>
+					<font fontName="SansSerif" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Todas las operaciones que el Cliente realice con su tarjeta o dispositivo como medio de pago afectará la cuenta siguiente: " + $P{pNumeroCuenta}]]></textFieldExpression>
+			</textField>
+			<rectangle radius="10">
+				<reportElement x="1" y="91" width="553" height="40" uuid="4a4de26c-50fc-47ab-a147-956a18686336">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="1" y="91" width="360" height="20" forecolor="#000000" backcolor="#BFBFBF" uuid="48ce5ad1-623a-47e4-a187-fe2065d3775b">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="1" y="94" width="350" height="15" uuid="f5b603de-c82c-45fb-9f08-e637fb56f843">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement>
+					<paragraph tabStopWidth="40"/>
+				</textElement>
+				<text><![CDATA[   3. CATEGORÍA DE TARJETA O DISPOSITIVO COMO MEDIO DE PAGO]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="20" y="114" width="534" height="16" uuid="fe410821-4ef9-4625-b97c-3b2573402d1f">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement>
+					<font fontName="SansSerif" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pCategoriaTarjeta}]]></textFieldExpression>
+			</textField>
+			<rectangle radius="10">
+				<reportElement x="1" y="134" width="553" height="60" uuid="90faa48e-6946-4dde-a86d-255ac1867047">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="1" y="134" width="360" height="20" forecolor="#000000" backcolor="#BFBFBF" uuid="14ba714c-5739-4a3a-b4d2-a5a5e51e7d1f">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="1" y="138" width="350" height="15" uuid="7a1ae199-a52a-41f9-97a9-a77224ab25dc">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement>
+					<paragraph tabStopWidth="40"/>
+				</textElement>
+				<text><![CDATA[   4. DATOS DE LA TARJETA O DISPOSITIVO COMO MEDIO DE PAGO]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="17" y="158" width="536" height="34" uuid="eee03fba-87a2-4084-8e3a-bdf0443e9e44">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement>
+					<font fontName="SansSerif" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Nombre en la Tarjeta: "+$P{pNombreClienteEnTarjeta}+"\n"
++"Referencia: "+$P{pNumeroTarjeta}]]></textFieldExpression>
+			</textField>
+			<rectangle radius="10">
+				<reportElement x="1" y="197" width="553" height="320" uuid="67a54fec-ea56-4911-adb3-b570449286cb">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+			</rectangle>
+			<rectangle>
+				<reportElement x="1" y="197" width="360" height="20" forecolor="#000000" backcolor="#BFBFBF" uuid="348b1c70-f3e5-459d-ab96-ad0a60aeea7a">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="1" y="200" width="350" height="15" uuid="e1363416-6c28-42f8-b33b-dbfdaf7a07d6">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement>
+					<paragraph tabStopWidth="40"/>
+				</textElement>
+				<text><![CDATA[   5. TARJETA O DISPOSITIVO COMO MEDIO DE PAGO ADICIONALES]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="17" y="220" width="536" height="295" uuid="96ff5373-a7e7-4a08-9e6b-63f6e12190ce">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement>
+					<font fontName="SansSerif" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA["a) Nombre: "+$P{pNombreClienteAD1}+" \n "+
+"   Referencia: "+$P{pNumeroTarjetaAD1}+"\n"+
+"    Nombre en la tarjeta: "+$P{pNombreClienteEnTarjetaAD1}+"\n"+
+"    Identificación: "+$P{pNumeroDocumentoAD1}+"\n"+
+"    Cuenta a vincular: "+$P{pNumeroCuentaAD1}+"\n\n"+
+
+"b) Nombre: "+$P{pNombreClienteAD2}+"\n"+
+"    Referencia: "+$P{pNumeroTarjetaAD2}+"\n"+
+"    Nombre en la tarjeta: "+$P{pNombreClienteEnTarjetaAD2}+"\n"+
+"    Identificación: "+$P{pNumeroDocumentoAD2}+"\n"+
+"    Cuenta a vincular: "+$P{pNumeroCuentaAD2}+"\n\n"+
+
+"c) Nombre: "+$P{pNombreClienteAD3}+"\n"+
+"    Referencia: "+$P{pNumeroTarjetaAD3}+"\n"+
+"    Nombre en la tarjeta: "+$P{pNombreClienteEnTarjetaAD3}+"\n"+
+"    Identificación: "+$P{pNumeroDocumentoAD3}+"\n"+
+"    Cuenta a vincular: "+$P{pNumeroCuentaAD3}+"\n\n"+
+
+"d) Nombre: "+$P{pNombreClienteAD4}+"\n"+
+"    Referencia: "+$P{pNumeroTarjetaAD4}+"\n"+
+"    Nombre en la tarjeta: "+$P{pNombreClienteEnTarjetaAD4}+"\n"+
+"    Identificación: "+$P{pNumeroDocumentoAD4}+"\n"+
+"    Cuenta a vincular: "+$P{pNumeroCuentaAD4}+""]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="30" y="510" width="254" height="105" uuid="ddb18e6f-136d-481f-bf77-e5c32db53fd6"/>
+				<textElement verticalAlignment="Bottom"/>
+				<textFieldExpression><![CDATA[$P{pTipoFirma}.equals("F")  ? (
+""
+):(
+($P{pFirmado}.equals("Y") ) ? (
+"Firmado electrónicamente por:\n" +
+$P{pNombreCliente}+"\n" +
+"Documento de Identidad: "+$P{pNumeroDocumento}+ "\n"+
+$P{pIddoc}+ "\n"+
+"Fecha: " + $P{pFechaFirma}+ "\n"+
+"Dirección: " + $P{pDireccionCliente}
+):(
+"Firmado electrónicamente por: "+ "\n"+
+"Documento de Identidad: "+ "\n"+
+"Fecha: " +"\n"+
+"Dirección: "
+))]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="280" y="615" width="240" height="1" uuid="a5f26a65-0e59-4483-84fb-e8c1140416bb"/>
+			</line>
+			<staticText>
+				<reportElement x="90" y="616" width="100" height="17" uuid="a79f71b0-ed54-4976-92d8-5b6e108b4878"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="10"/>
+				</textElement>
+				<text><![CDATA[CLIENTE]]></text>
+			</staticText>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="290" y="510" width="254" height="105" uuid="ddb18e6f-136d-481f-bf77-e5c32db53fd7"/>
+				<textElement verticalAlignment="Bottom"/>
+				<textFieldExpression><![CDATA[$P{pTipoFirma}.equals("F")  ? (
+""
+):(
+($P{pFirmado}.equals("Y") ) ? (
+"Firmado electrónicamente por:\n" +
+$P{pNombreApoderado}+"\n" +
+"Documento de Identidad: "+$P{pNumeroDocumentoApoderado}+ "\n"+
+$P{pIddoc}+ "\n"+
+"Fecha: " + $P{pFechaFirma}+ "\n"+
+"Dirección: " + $P{pDirApoderadoBanco}
+):(
+"Firmado electrónicamente por: "+ "\n"+
+"Documento de Identidad: "+ "\n"+
+"Fecha: " +"\n"+
+"Dirección: "
+))]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="20" y="615" width="240" height="1" uuid="e138b449-0ca3-4fc4-a3a7-44653a3bab04"/>
+			</line>
+			<textField>
+				<reportElement x="350" y="616" width="100" height="17" uuid="d302ba79-8725-4683-a57f-b2a9573c3e9d"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pUsuarioSistema}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="26" splitType="Stretch">
+			<staticText>
+				<reportElement x="1" y="0" width="553" height="26" uuid="4fb6a8a3-577c-4141-9c32-c5b739347cfd"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="9.5"/>
+				</textElement>
+				<text><![CDATA[El modelo del presente contrato ha sido depositado en la Superintendencia del Sistema Financiero en fecha 8 de Noviembre de 2018, en cumplimiento a lo establecido en el artículo 22 de la Ley de Protección al Consumidor y el artículo 32 de su Reglamento.]]></text>
+			</staticText>
+		</band>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>

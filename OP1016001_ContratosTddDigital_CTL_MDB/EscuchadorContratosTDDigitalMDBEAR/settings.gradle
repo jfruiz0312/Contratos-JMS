@@ -1,0 +1,3 @@
+rootProject.name = 'EscuchadorContratosTDDigitalMDBEAR'
+include 'EscuchadorContratosTDDigitalMDB'
+project(':EscuchadorContratosTDDigitalMDB').projectDir = new File('../EscuchadorContratosTDDigitalMDB')

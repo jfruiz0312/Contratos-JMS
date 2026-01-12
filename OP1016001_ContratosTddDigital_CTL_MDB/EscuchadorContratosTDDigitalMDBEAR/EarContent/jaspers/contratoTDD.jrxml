@@ -1,0 +1,1394 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="contratoTDD" pageWidth="700" pageHeight="842" columnWidth="660" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="941dc206-cffd-4cac-8132-9594c70e2420">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<property name="com.jaspersoft.studio.unit." value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageHeight" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.topMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.bottomMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.leftMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.rightMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnSpacing" value="pixel"/>
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="pLogo" class="java.lang.String"/>
+	<parameter name="pIdTransaccion" class="java.lang.String"/>
+	<parameter name="pNumeroSolicitud" class="java.lang.String"/>
+	<parameter name="pNitApoderado" class="java.lang.String"/>
+	<parameter name="pNombreApoderado" class="java.lang.String"/>
+	<parameter name="pDuiApoderado" class="java.lang.String"/>
+	<parameter name="pNombreCliente" class="java.lang.String"/>
+	<parameter name="pDomicilioCliente" class="java.lang.String"/>
+	<parameter name="pDuiCliente" class="java.lang.String"/>
+	<parameter name="pNumOtroDoc" class="java.lang.String"/>
+	<parameter name="pCarnetResCliente" class="java.lang.String"/>
+	<parameter name="pNitCliente" class="java.lang.String"/>
+	<parameter name="pNumeroCuenta" class="java.lang.String"/>
+	<parameter name="pMembresiaTD" class="java.lang.String"/>
+	<parameter name="pMembresiaTDC" class="java.lang.String"/>
+	<parameter name="pMembresiaTDJ" class="java.lang.String"/>
+	<parameter name="pMembresiaTDO" class="java.lang.String"/>
+	<parameter name="pMembresiaTDP" class="java.lang.String"/>
+	<parameter name="pMembresiaTDPF" class="java.lang.String"/>
+	<parameter name="pComisionLocal" class="java.lang.String"/>
+	<parameter name="pComisionInter" class="java.lang.String"/>
+	<parameter name="pCostoExtra" class="java.lang.String"/>
+	<parameter name="pCostoPulsera" class="java.lang.String"/>
+	<parameter name="pCostoSticker" class="java.lang.String"/>
+	<parameter name="pCiudadAgencia" class="java.lang.String"/>
+	<parameter name="pDiaContrato" class="java.lang.String"/>
+	<parameter name="pMesContrato" class="java.lang.String"/>
+	<parameter name="pAnioContrato" class="java.lang.String"/>
+	<parameter name="pIdDoc" class="java.lang.String"/>
+	<parameter name="pFechaFirma" class="java.lang.String"/>
+	<parameter name="pDireccionApoderado" class="java.lang.String"/>
+	<parameter name="pDireccionCliente" class="java.lang.String"/>
+	<parameter name="pTipoFirma" class="java.lang.String"/>
+	<parameter name="pFirmado" class="java.lang.String"/>
+	<parameter name="pAlmacenarCM" class="java.lang.String"/>
+	<parameter name="pTipoOtroDoc" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<columnHeader>
+		<band height="69">
+			<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+			<staticText>
+				<reportElement x="150" y="50" width="334" height="15" uuid="a942eb86-73cf-4a4d-93b7-aeb465331f23">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[CONTRATO PARA EL USO DE TARJETA DE DÉBITO]]></text>
+			</staticText>
+			<image>
+				<reportElement key="image" x="76" y="7" width="176" height="35" uuid="8bfcabab-3fa9-4bc6-9123-26e47ebb61a4">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<imageExpression><![CDATA["/imagenes/logo_BA01.gif"]]></imageExpression>
+			</image>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="699" splitType="Stretch">
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.FreeLayout"/>
+			<staticText>
+				<reportElement x="78" y="53" width="226" height="20" uuid="a6fb0db5-0dac-41a4-95e7-baad1725c978"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[1. BANCO AGRICOLA, SOCIEDAD ANÓNIMA]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="73" width="226" height="20" uuid="e976b853-0f6b-45fd-b3c3-779fe7ed2030">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[DOMICILIO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="93" width="226" height="20" uuid="4ad413e7-3387-4337-b500-666f0cd12447">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[NIT]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="113" width="226" height="20" uuid="73659b23-a51c-404e-b906-46fa26e8a508">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[APODERADO BANCO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="133" width="226" height="20" uuid="26033b6d-2e48-4187-892b-e28cf6ac9478">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[DUI]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="78" y="213" width="226" height="20" uuid="afe412a8-0f2b-45cb-80dd-183d81507378">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[NIT]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="304" y="53" width="286" height="20" uuid="2a28ae7e-d949-4124-8b1c-271e9338aeb3">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["\"BANCO\""]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="304" y="73" width="286" height="20" uuid="eef06247-8ad8-47b9-be8f-cf5925dec4ef">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["SAN SALVADOR"]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="304" y="93" width="286" height="20" uuid="9b57d8e5-e7f8-4981-9106-9f298f088918">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pNitApoderado}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="304" y="113" width="286" height="20" uuid="7243e520-845e-4223-89b5-3a17ace21a0e">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pNombreApoderado}]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement x="304" y="133" width="286" height="20" uuid="5a5178c2-2691-42fe-a7f0-920cca380ecf">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pDuiApoderado}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="304" y="153" width="286" height="20" uuid="fc6b7992-28e6-4b05-849a-6b41a34385fb">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["\"CLIENTE\""]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement x="304" y="193" width="286" height="20" uuid="3c3c5601-0e68-4fbc-a09b-2fb2bdd98253">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pDuiCliente} != null ? $P{pDuiCliente} : $P{pNumOtroDoc} != null ? $P{pNumOtroDoc} : $P{pCarnetResCliente}]]></textFieldExpression>
+			</textField>
+			<textField pattern="####-######-###-#" isBlankWhenNull="true">
+				<reportElement x="304" y="213" width="286" height="20" uuid="35d03ffb-9f2e-4a55-8b40-1c7e3a5c8b5d">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pNitCliente}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="78" y="193" width="226" height="20" uuid="678a9928-d1c9-4138-a79f-a3aa050f8d2e">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pDuiCliente} != null ? "DUI" : $P{pNumOtroDoc} != null ? "PASAPORTE" : "CARNET DE RESIDENTE"]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="78" y="153" width="226" height="20" uuid="209b6873-6895-4a66-8fac-7e558b7829e3">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["2. " + $P{pNombreCliente}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+				<reportElement x="76" y="21" width="510" height="30" uuid="ca147f3d-ad96-4fac-b608-10e6f41fab88">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement>
+					<font fontName="SansSerif" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Las partes contratantes aquí nominadas convenimos en celebrar el presente contrato para el uso de tarjeta de débito que regirá por las cláusulas siguientes:"]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="304" y="1" width="279" height="15" uuid="db0f8b37-3f4d-443b-8257-c89ac461f9f9">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Right">
+					<font fontName="SansSerif"/>
+				</textElement>
+				<textFieldExpression><![CDATA["NUMERO DE SOLICITUD " + $P{pNumeroSolicitud}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="75" y="246" width="250" height="15" uuid="f89560c4-0ce4-447b-8681-88a3ff3733b8">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[1) OBJETO.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="75" y="294" width="250" height="15" uuid="b707e18c-42e9-42bb-a1ab-f37ceebbcb32">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[2) TARJETAS Y CUENTAS VINCULADAS.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="75" y="403" width="250" height="15" uuid="52f77a70-7d68-4efd-81f3-021f4e16e993">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[3) DESCRIPCIÓN DE LOS SERVICIOS.]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="78" y="173" width="226" height="20" uuid="c6c9ea47-ff7f-4de2-b620-b37d39701626">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["DOMICILIO"]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="304" y="173" width="286" height="20" uuid="cb750e93-6331-41f3-a99b-5566244cd267">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pDomicilioCliente}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="76" y="311" width="501" height="89" uuid="91abc4a5-469d-4588-933f-7a8fe3cde3fc">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El presente contrato comprende las tarjetas principales y adicionales expedidas por el Banco a solicitud del cliente. Así como cualquier dispositivo físico o electrónico que el Banco ponga a disposición del cliente como medio de pago para utilizar los servicios aquí descritos. El cliente podrá designar la cuenta a la cual vinculará cada tarjeta, dispositivo físico o electrónico y por tanto todas las operaciones realizadas con cada medio de pago afectarán la cuenta designada. Estas tarjetas o dispositivos son propiedad del Banco y serán entregados al cliente en comodato y deberán ser devueltos al Banco en caso que este lo requiera. La solicitud de las tarjetas y cualquier dispositivo físico o electrónico como medio de pago se entenderá incorporada al presente contrato."]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="76" y="263" width="501" height="30" uuid="32ccdf3f-7599-419c-94cf-b320ab035714">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["La prestación de servicios bancarios y operaciones mediante tarjeta de débito y cualquier otro medio de pago en la red de equipos y canales electrónicos que el Banco pone a disposición del cliente."]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="76" y="420" width="501" height="140" uuid="af9121f0-33be-42d7-8381-2e132080a908">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Los servicios comprenderán operaciones tales como: a) Pagos en terminales POS (punto de venta); b) Consultas de saldos de sus cuentas corrientes, ahorro, préstamos, tarjetas de crédito, Puntos Banco Agrícola, depósitos a plazo; c) Transferencias de fondos entre cuentas propias y a terceros, a cuentas propias y de terceros con bancos adscritos a ACH; d) Pagos de préstamos, tarjetas de crédito y servicios; e) Cualquier otro servicio que el Banco ponga a su disposición. \n\nEl cliente reconoce la naturaleza del sistema de tarjetas de crédito y débito, así como el ecosistema en el que funciona y las facilidades de interconexión para uso internacional. En ese sentido, el Banco celebra de tiempo en tiempo contratos con otros actores que coadyuvan y complementan la calidad y eficiencia de los servicios objeto de este contrato; de tal forma que, para cumplir la finalidad e interoperabilidad del sistema, es necesario compartir información personal de los clientes cuyo consentimiento manifiesta expresamente con el uso de los servicios descritos en el presente contrato."]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="76" y="584" width="501" height="42" uuid="729b6f81-4195-4d62-a729-6f150cf86df4">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El Banco pone a disposición del cliente equipos y sistemas que permitan el acceso a los presentes servicios tales como Red de pagos POS (punto de venta), Kioskos 7/24, Cajeros Automáticos 7/24, Telebanca 7/24, corresponsales financieros y los canales propios o de terceros que el Banco ponga a su disposición."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="75" y="568" width="250" height="15" uuid="75cf0348-c2f8-4eac-8885-77c5c06073e2">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[4) USO DEL EQUIPO Y CANALES ELECTRÓNICOS.]]></text>
+			</staticText>
+		</band>
+		<band height="699">
+			<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+			<staticText>
+				<reportElement x="75" y="3" width="250" height="15" uuid="c8fe9569-9ce0-4bd8-8a91-bd206df5db5d">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[5) MÉTODO DE IDENTIFICACIÓN.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="75" y="203" width="250" height="15" uuid="a20b9f76-84a7-4524-b74a-d73b0adf06ab">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[6) RESPONSABILIDADES DEL “BANCO”.]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="76" y="19" width="501" height="183" uuid="afa9c920-1acf-4ac6-b321-27db9cc48cad">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El cliente deberá proceder a la creación de su Código Personal o PIN (número de identificación personal por sus siglas en inglés) el cual constituye el MÉTODO DE IDENTIFICACIÓN y consentimiento en las operaciones que este realice. El Banco también podrá establecer otros MÉTODOS DE IDENTIFICACIÓN tales como: Lectores de huellas dactilares, retina y cualquier otro método que cumpla con dicha finalidad. Estos métodos constituirán un tipo de firma electrónica del cliente. \nEs entendido que: a) Los métodos de identificación son propiedad del cliente y podrá cambiarlos según las características especiales de cada método; b) Será única y absoluta responsabilidad del cliente la custodia, confidencialidad y buen uso de sus métodos de identificación; c) Toda información y operaciones utilizando algún método de identificación se entenderá que ha sido con el consentimiento del cliente; d) Por el carácter electrónico de estos servicios los métodos de identificación y documentos que sean generados sustituyen la firma autógrafa del cliente, es decir, equivalen funcionalmente; e) Toda información u operaciones derivadas de su uso se entenderán que han sido firmadas, aceptadas y autorizadas de forma legítima por el cliente con su expreso consentimiento. En consecuencia, toda constancia emitida desde la bitácora de los sistemas, documentos o registros electrónicos del Banco será prueba suficiente para demostrar y comprobar la existencia de toda transacción u operación bancaria derivada de este contrato."]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="76" y="219" width="501" height="130" uuid="9f25d1c1-7afa-4c2e-8ec8-ed2a40db3b25">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["1) Garantizar la seguridad de la infraestructura tecnológica para brindar el servicio, tanto en las instalaciones, en sus sistemas y en sus procesos lógicos y físicos. No obstante, el Banco podrá actualizar, suspender y/o interrumpir el servicio, por razones de seguridad y sobre todo ante situaciones tales como los casos de; phishing, operaciones riesgosas o sospechosas, vulneración de los métodos de identificación del cliente; 2) Garantizar la continuidad del servicio en niveles de alta disponibilidad, salvo casos fortuitos o de fuerza mayor; en todo caso el Banco lo comunicará oportunamente; 3) Atender consultas del Cliente particularmente sobre la operatividad de procesos a través de canales electrónicos y los procesos operativos de los cuales el Banco es responsable; 4) Poner a disposición del cliente los estados de cuenta y los respectivos comprobantes. Cuando el Cliente utilice los equipos o servicios de conectividad ajenos al Banco, este último no asume ninguna responsabilidad por las fallas o errores producidos por estos."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="75" y="349" width="250" height="15" uuid="a9694ede-beee-486f-bbab-954a78e01a6d">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[7) RESPONSABILIDADES DE “EL CLIENTE”.]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="76" y="365" width="501" height="140" uuid="a30c7648-9542-46f6-a85f-525b4c6903c6">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El cliente se obliga a: 1) Reportar inmediatamente al Banco el robo o extravío de su tarjeta o medio de pago, clave, PIN o cualquier otro método de identificación. En caso de no hacerlo el cliente será responsable de los daños que ocurran antes de notificar al Banco por medio de telebanca al 2210-0000 disponible las 24 horas del día; 2) Completar cualquier formulario relacionado a operaciones bancarias por los montos establecidos en la Ley Contra el Lavado de Dinero y de Activos y demás normas aplicables; 3) Brindar toda la información que se le requiera sobre su identidad, datos personales y sobre la actividad económica a la que se dedica, la procedencia o destino de los fondos transferidos en cualquier tipo de cuenta o cualquier otra información necesaria para el debido “conocimiento del cliente” quien deberá mantener la información y datos personales actualizados; 4) No realizar operaciones o transacciones que contraríen la ley o las buenas prácticas mercantiles bancaria nacional e internacional. El cliente reconoce que el incumplimiento de estas obligaciones faculta al Banco para dar por terminado el presente contrato."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="75" y="506" width="250" height="15" uuid="06df81fa-71d5-4c47-8e67-cd05419900d2">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[8) ALCANCE Y SUSPENSIÓN DE LOS SERVICIOS.]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="76" y="522" width="501" height="30" uuid="978507b6-3fe5-4161-8bb3-6cabcb01000e">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El Banco pondrá a disposición del cliente los servicios y funcionalidades de acuerdo a las capacidades y condiciones de uso de los equipos y sistemas."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="75" y="551" width="250" height="15" uuid="932a775d-a85a-4640-b78f-bb7febf2b3c9">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[9) COMPRAS EN COMERCIOS AFILIADOS.]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="76" y="567" width="501" height="40" uuid="e1e24105-f717-4478-8471-d336fbe87dc8">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El Banco no es responsable por las mercancías o servicios adquiridos por el cliente en los comercios afiliados. Cualquier disputa será arreglada directamente con el proveedor, no pudiéndole oponer al Banco compensación o reclamo que se tuviese en contra el comercio afiliado."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="75" y="608" width="250" height="15" uuid="a8ddae8f-6696-42ff-9bf6-34b466804d4d">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[10) RENOVACIÓN Y REPOSICIÓN DE TARJETAS.]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="76" y="623" width="501" height="45" uuid="4688b200-374a-4d45-a642-c4e5abb93aa0">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El cliente autoriza al Banco para renovar las tarjetas o cualquier otro medio de pago a su vencimiento y ponerlas a su disposición del cliente. Así mismo el cliente podrá solicitar la reposición de sus tarjetas u otro medio de pago comunicando el motivo al Banco."]]></textFieldExpression>
+			</textField>
+		</band>
+		<band>
+			<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+		</band>
+		<band height="699">
+			<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+			<staticText>
+				<reportElement x="75" y="240" width="250" height="15" uuid="82de9bf7-ff59-4dd3-8394-8dcd7a491fe9">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[11.2) COMISIONES.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="76" y="256" width="120" height="20" uuid="51b619a1-f81f-413b-b40d-e49f22af3d2b">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[COMISIÓN]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="196" y="256" width="260" height="20" uuid="f2232bf7-5fb6-4259-a727-fbb3e8f7e584"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[CONCEPTO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="456" y="256" width="120" height="20" uuid="5412b3e5-f79b-4f77-8c7a-30985014f733">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[MONTO Y PERÍODO]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="76" y="276" width="120" height="100" uuid="7d9b5f3e-f57c-44cb-a5d3-41a01995a5e1">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Operaciones / retiros en \n" +
+"efectivo en otras redes \n" +
+"locales."]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="456" y="276" width="120" height="100" uuid="72a3f080-622c-49d8-8b6d-bf814dab1d87">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Hasta $" + $P{pComisionLocal} + "*"]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="196" y="276" width="260" height="100" uuid="20a7569d-51b8-4347-8232-aee032cab8cc"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph lineSpacing="Single" leftIndent="3" rightIndent="6"/>
+				</textElement>
+				<text><![CDATA[Gastos asociados con la utilización del servicio de dispensar efectivo a nuestros clientes en los cajeros automaticos de otras redes locales no propias de Banco Agricola, la comisión esta asociada a los gastos pagados por Banco Agricola a los proveedores externos por el servicio de procesamiento de la transacción y provisionar sus cajeros con efectivo.]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="76" y="376" width="120" height="110" uuid="df2719a3-a4cd-4c07-b7b8-da040d9dd98f">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Operaciones / retiros en \n" +
+"efectivo en otras redes \n" +
+"internacionales."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="196" y="376" width="260" height="110" uuid="98181182-f01b-4453-b230-cd9a791ace99"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph lineSpacing="Single" leftIndent="3" rightIndent="6"/>
+				</textElement>
+				<text><![CDATA[Gastos asociados con la utilización del servicio de dispensar efectivo a nuestros clientes en los cajeros automaticos de otras redes internacionales fuera de nuestro país, la comisión esta asociada a los gastos pagados a los proveedores externos por Banco Agrícola por el servicio de procesamiento de la transacción, gastos con las franquicia en la que se realiza la transacción y provisionar sus cajeros con efectivo.]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="456" y="376" width="120" height="110" uuid="83fdc8ff-c69d-4401-8cea-1efbc82fcde4">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Hasta $" + $P{pComisionInter} + "*"]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="76" y="486" width="120" height="39" uuid="33e7d07a-47ac-44ca-916b-6e19226002ac">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Reposición de tarjeta por \n" +
+"robo o extravío."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="196" y="486" width="260" height="39" uuid="a9358185-a584-4a40-bf9e-8f12b292769e"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph lineSpacing="Single" leftIndent="3" rightIndent="6"/>
+				</textElement>
+				<text><![CDATA[Comisión por reposición de la tarjeta de débito por robo, extravío o deterioro]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="456" y="486" width="120" height="39" uuid="d88c077b-113f-4fb5-a6d7-a22205bed7ca">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Hasta $" + $P{pCostoExtra} + "*"]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="76" y="525" width="120" height="55" uuid="d183f3f6-619a-4f69-9ed3-803e7d5eaa4f">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Emisión o reposición de \n" +
+"Pulsera Contactless Débito."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="196" y="525" width="260" height="55" uuid="df19a18b-bdd3-41ec-89e5-b8c9e610774d">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph lineSpacing="Single" leftIndent="3" rightIndent="6"/>
+				</textElement>
+				<text><![CDATA[Comisión por emisión de nuevo o reposición de plástico y brazalete para pulseras contactless.]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="456" y="525" width="120" height="55" uuid="55bf4a05-f1db-4d9f-9211-81f1b05f8ed8"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Hasta $" + $P{pCostoPulsera} + " + IVA por emisión de pulsera o reposición"]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="76" y="580" width="120" height="52" uuid="7c38e9ae-fbc7-47d8-9a84-22e587f93046">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Emisión o reposición de \n" +
+"Sticker Contactless Débito."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="196" y="580" width="260" height="52" uuid="405221d9-209f-4f2a-b4fc-f3367f43c0a9"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Justified" verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph lineSpacing="Single" leftIndent="3" rightIndent="6"/>
+				</textElement>
+				<text><![CDATA[Comisión por emisión de nuevo o reposición de plástico para stickers contactless.]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="456" y="580" width="120" height="52" uuid="d545e307-d06f-4784-9c65-56fe290ba205">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Hasta $" + $P{pCostoSticker} + " + IVA por emisión de sticker o reposición"]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="456" y="633" width="121" height="12" uuid="27962e6e-3e39-4e1a-b974-b95f003c94bc">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Right" verticalAlignment="Top">
+					<font fontName="SansSerif" size="8" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[* Precios no incluyen IVA.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="76" y="101" width="250" height="20" uuid="eab48f79-4985-4bcd-8d35-ffb20c3389a9">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[Tarjeta de Débito]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="76" y="121" width="250" height="20" uuid="ccc9049c-0058-4255-9a00-ef4116101a7e">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[Tarjeta de Débito Clásica]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="76" y="141" width="250" height="20" uuid="a3fd9b93-fb87-416e-b115-89b571294f0c">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[Tarjeta de Débito Joven]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="76" y="161" width="250" height="20" uuid="ed0bbe2c-a4bb-4da1-ab51-925ffb0cc716">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[Tarjeta de Débito Oro]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="76" y="181" width="250" height="20" uuid="96f6d86c-694c-4a13-b121-0e2a2f45c479">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[Tarjeta de Débito Platinum]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="326" y="181" width="250" height="20" uuid="d77471eb-1446-473e-8368-54b20962ad20">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Hasta $" + $P{pMembresiaTDP} + " a partir del 3° Mes."]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="326" y="161" width="250" height="20" uuid="b363712b-2074-4afb-bb98-0cc661e87c8e">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Hasta $" + $P{pMembresiaTDO} + " a partir del 3° Mes."]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="326" y="141" width="250" height="20" uuid="408e3522-f78a-4595-8a8a-d8156023a671">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Hasta $" + $P{pMembresiaTDJ} + " a partir del 3° Mes."]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="326" y="121" width="250" height="20" uuid="3566438f-9c5c-4440-9a14-993463a828a7">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Hasta $" + $P{pMembresiaTDC} + " a partir del 3° Mes."]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="326" y="101" width="250" height="20" uuid="5f1c732f-ca0e-4251-8cd2-c197fc3b3e44">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Hasta $" + $P{pMembresiaTD} + " a partir del 12° Mes."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="76" y="201" width="250" height="20" uuid="d975f6ea-434b-445d-9c2a-b01198ab1b66">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[Tarjeta de Débito Preferencial]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="326" y="201" width="250" height="20" uuid="8d7d30e4-2c3f-4508-b34e-ca778d3996b5">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Hasta $" + $P{pMembresiaTDPF} + " a partir del 3° Mes."]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="75" y="2" width="250" height="15" uuid="1f8e7184-c3a1-45ec-a495-b067d94c118f">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[11) COMISIONES Y RECARGOS.]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true" isBlankWhenNull="false">
+				<reportElement x="76" y="17" width="501" height="32" uuid="cfd33b79-5b84-487e-b696-210c46bff7a6">
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA["El Cliente autoriza el cobro de las comisiones y recargos con cargo a la cuenta número " + $P{pNumeroCuenta} + " o a cualquier ota cuenta que este vinculada a las tarjetas u otro medio de pago, cuyas tarifas a la fecha son:"]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="75" y="49" width="250" height="15" uuid="282da833-51df-4b0f-a317-703a12a4b60d">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[11.1) MEMBRESÍA MENSUAL.]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="76" y="64" width="501" height="30" uuid="a466c301-4e07-4f50-97d3-c54d84020771">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["Comisión por el uso de marcas y franquicias a nivel nacional e internacional, acceso a puntos de venta y ATM en todo el mundo y procesamiento de las transacciones del cliente."]]></textFieldExpression>
+			</textField>
+		</band>
+		<band height="676">
+			<staticText>
+				<reportElement x="75" y="3" width="274" height="15" uuid="924b31bd-06a4-4145-b4dc-ee5881aa985a">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[12) VARIABILIDAD DE COMISIONES Y RECARGOS.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="75" y="111" width="274" height="15" uuid="6eff4f26-d5cd-4e7b-98c9-f773ee8dcf59">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif" isBold="false"/>
+					<paragraph leftIndent="2"/>
+				</textElement>
+				<text><![CDATA[13. PLAZO Y TERMINACIÓN DEL CONTRATO:]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true" isBlankWhenNull="false">
+				<reportElement x="76" y="176" width="501" height="69" uuid="94743833-56ac-4f76-8106-21e2a81bfdc2"/>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El CLIENTE declara, que ha leído, comprende y acepta los efectos legales de este contrato, los cuales le han sido debidamente explicados por el Banco. En fe de lo anterior firmamos el presente documento en " + $P{pCiudadAgencia} + " a los " + $P{pDiaContrato}.toString() + " días del mes de " + $P{pMesContrato} .toString()+ " del año " + $P{pAnioContrato}.toString()]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" positionType="Float" x="66" y="353" width="255" height="93" uuid="f53dd3bb-d5f6-4962-9562-907e1e8c9882"/>
+				<textElement verticalAlignment="Bottom">
+					<font fontName="SansSerif"/>
+				</textElement>
+				<textFieldExpression><![CDATA[(
+    $P{pTipoFirma}.equalsIgnoreCase("F")  ?
+    	"" :
+    $P{pTipoFirma}.equalsIgnoreCase("E") && $P{pFirmado}.equalsIgnoreCase("N") ?
+    	("Firmado electrónicamente por:\n" +
+		"Documento de Identidad:\n"+
+		"Fecha:\n" +
+		"Direccion: ") :
+    $P{pTipoFirma}.equalsIgnoreCase("E") && $P{pFirmado}.equalsIgnoreCase("Y") ?
+    	("Firmado electrónicamente por:\n" +
+		$P{pNombreCliente}+"\n" +
+		"Documento de Identidad: "+($P{pDuiCliente} != null ? $P{pDuiCliente} : $P{pNumOtroDoc} != null ? $P{pNumOtroDoc} : $P{pCarnetResCliente})+ "\n"+
+		$P{pIdDoc}+ "\n" +
+		"Fecha: " + $P{pFechaFirma} + "\n" +
+		"Direccion: " + $P{pDireccionCliente}) : ""
+)]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement key="line" x="66" y="448" width="255" height="1" uuid="49b379c1-c64c-4ac2-b8ab-a8a353d2b43a">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+			</line>
+			<staticText>
+				<reportElement key="staticText" x="136" y="449" width="100" height="20" uuid="62314a01-4361-4eb5-97da-3ff8bd46fcbd"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif"/>
+				</textElement>
+				<text><![CDATA[CLIENTE]]></text>
+			</staticText>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="350" y="349" width="254" height="97" uuid="077cfd2a-9557-4ce4-80ef-b7f88bba57e5"/>
+				<textElement verticalAlignment="Bottom"/>
+				<textFieldExpression><![CDATA[(
+    $P{pTipoFirma}.equalsIgnoreCase("F") ?
+    	"" :
+    $P{pTipoFirma}.equalsIgnoreCase("E") && $P{pFirmado}.equalsIgnoreCase("N") ?
+    	("Firmado electrónicamente por:\n" +
+		"Apoderado Especial"+ "\n" +
+		"Documento de Identidad:\n"+
+		"Fecha:\n" +
+		"Direccion: ") :
+    $P{pTipoFirma}.equalsIgnoreCase("E") && $P{pFirmado}.equalsIgnoreCase("Y") ?
+    	("Firmado electrónicamente por:\n" +
+		$P{pNombreApoderado}+"\n" +
+		"Apoderado Especial"+ "\n" +
+		"Documento de Identidad: "+$P{pDuiApoderado}+ "\n"+
+		$P{pIdDoc}+ "\n" +
+		"Fecha: " + $P{pFechaFirma} + "\n" +
+		"Direccion: " + $P{pDireccionApoderado}) : ""
+)]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement key="line" x="350" y="448" width="255" height="1" uuid="416b83dc-b670-47c4-8871-1ea66e1c3276">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+			</line>
+			<staticText>
+				<reportElement key="staticText" x="424" y="449" width="100" height="20" uuid="3a0ed7f0-731e-49e9-90f2-4d9c16a73de1"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif"/>
+				</textElement>
+				<text><![CDATA[BANCO]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="76" y="20" width="501" height="90" uuid="1a24644f-59ad-4777-bf93-670bd8d9f8ec">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["De conformidad al Art. 64 de la Ley de Bancos y demás normas aplicables, las comisiones y recargos podrán variar previa la publicación a que se refiere dicho artículo. De la misma forma se entenderá como parte del presente contrato los nuevos servicios prestados al cliente y las comisiones correspondientes conforme a la normativa pertinente para la transparencia de las operaciones financieras. El cliente acepta que dichas publicaciones se entenderán como notificaciones efectivas y además el Banco podrá notificar por cualquiera de los siguientes medios: Correo electrónico del cliente, Canales electrónicos que el Banco tenga a disposición, Agencias del Banco y el correo directo."]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="76" y="128" width="501" height="40" uuid="8eef5bbd-0990-407a-bc6e-0e13e061f8c9">
+					<property name="com.jaspersoft.studio.unit.x" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+				</reportElement>
+				<textElement textAlignment="Justified"/>
+				<textFieldExpression><![CDATA["El plazo del presente contrato será indeterminado y podrá darse por terminado en cualquier momento: a) A opción de cualquiera de las partes previa notificación a la otra; b) Cuando el Banco se vea imposibilitado para la prestación del servicio; c) En los demás casos previstos en el presente contrato."]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<pageFooter>
+		<band height="30">
+			<staticText>
+				<reportElement x="60" y="4" width="550" height="26" uuid="84cd634d-59ed-47aa-8c7b-01ed8837491a">
+					<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.y" value="pixel"/>
+				</reportElement>
+				<textElement>
+					<font fontName="SansSerif" size="8"/>
+				</textElement>
+				<text><![CDATA[El modelo del presente contrato ha sido depositado en la Superintendencia del Sistema Financiero en fecha 8 de Noviembre de
+2018, en cumplimiento a lo establecido en el artículo 22 de la Ley de Protección al Consumidor y el artículo 32 de su Reglamento.]]></text>
+			</staticText>
+		</band>
+	</pageFooter>
+</jasperReport>

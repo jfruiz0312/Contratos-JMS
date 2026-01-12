@@ -1,0 +1,80 @@
+
+dev:
+  -
+    - type: queue
+      queueType: peticion
+      environment: standalone
+      useServiceConnection: true
+      wasServiceConnection: 'ibmwas-Internos-dev'
+      server: '$(was.process)'
+      wsadminPath: wsadmin.sh
+      jmsQueue: jms/EscuchadorContratosTDDigitalReq
+      queueName: AS400.TO.MDB.TDDIGITAL.REQ.CL
+      qmgrName: '$(gatewayQM)'
+      enabled: true
+    - type: actspec
+      environment: standalone
+      useServiceConnection: true
+      wasServiceConnection: 'ibmwas-Internos-dev'
+      server: '$(was.process)'
+      wsadminPath: wsadmin.sh
+      jmsActSpecName: EscuchadorContratosTDDigitalActivationSpec
+      jndiQueue: eis/EscuchadorContratosTDDigitalActivationSpec
+      qmngrName: '$(gatewayQM)'
+      qmngrPort: '$(portQM)'
+      qmngrHost: '$(hostQM)'
+      qmngrChannel: '$(channelConnQM)'
+      enabled: true
+qa:
+  -
+    - type: queue
+      queueType: peticion
+      environment: standalone
+      useServiceConnection: true
+      wasServiceConnection: 'ibmwas-Internos-qa'
+      server: '$(was.process)'
+      wsadminPath: wsadmin.sh
+      jmsQueue: jms/EscuchadorContratosTDDigitalReq
+      queueName: AS400.TO.MDB.TDDIGITAL.REQ.CL
+      qmgrName: '$(gatewayQM)'
+      enabled: true
+    - type: actspec
+      environment: standalone
+      useServiceConnection: true
+      wasServiceConnection: 'ibmwas-Internos-qa'
+      server: '$(was.process)'
+      wsadminPath: wsadmin.sh
+      jmsActSpecName: EscuchadorContratosTDDigitalActivationSpec
+      jndiQueue: eis/EscuchadorContratosTDDigitalActivationSpec
+      qmngrName: '$(gatewayQM)'
+      qmngrPort: '$(portQM)'
+      qmngrHost: '$(hostQM)'
+      qmngrChannel: '$(channelConnQM)'
+      enabled: true
+prod:
+  -
+    - type: queue
+      queueType: peticion
+      environment: standalone
+      useServiceConnection: true
+      wasServiceConnection: 'ibmwas-IntExtDmgr-prod'
+      server: '$(was.process)'
+      wsadminPath: wsadmin.sh
+      jmsQueue: jms/EscuchadorContratosTDDigitalReq
+      queueName: AS400.TO.MDB.TDDIGITAL.REQ.CL
+      qmgrName: '$(gatewayQM)'
+      enabled: true
+    - type: actspec
+      environment: standalone
+      useServiceConnection: true
+      wasServiceConnection: 'ibmwas-IntExtDmgr-prod'
+      server: '$(was.process)'
+      wsadminPath: wsadmin.sh
+      jmsActSpecName: EscuchadorContratosTDDigitalActivationSpec
+      jndiQueue: eis/EscuchadorContratosTDDigitalActivationSpec
+      qmngrName: '$(gatewayQM)'
+      qmngrPort: '$(portQM)'
+      qmngrHost: '$(hostQM)'
+      qmngrChannel: '$(channelConnQM)'
+      enabled: true
+ 

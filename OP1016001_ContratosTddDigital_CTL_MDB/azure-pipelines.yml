@@ -1,0 +1,131 @@
+parameters:
+- name: agentPool
+  type: string
+  default: Empty
+  values:
+    - Empty
+    - DeployWAS
+    - DeployJavaPRD
+
+resources:
+  repositories:
+    - repository: templates
+      type: git
+      name: 'Administración TI/NU1098009_PipelinesTemplates_DevOps'
+
+trigger:
+  branches:
+    include:
+      - develop
+      - release
+      - master
+  paths:
+    exclude:
+      - azure-pipelines.yml
+
+name: $(Build.SourceBranchName).$(date:yyyyMMdd)$(rev:.r)
+
+stages:
+- stage: Build
+  jobs:
+  - job: Compiler_Job
+    displayName: Compiler Job
+    ${{ if eq(parameters.agentPool, 'Empty') }}:
+      pool:
+        ${{ if eq(variables['Build.SourceBranchName'], 'master') }}:
+          name: DeployJavaPRD
+        ${{ elseif eq(variables['Build.SourceBranchName'], 'release') }}:
+          name: DeployWAS
+        ${{ else }}:
+          name: DeployWAS
+    ${{ else }}:
+      pool: ${{ parameters.agentPool }}
+
+    variables:
+      - group: DevOps Security
+
+      - ${{ if eq(variables['Build.SourceBranchName'], 'master') }}:
+        - group: MqWasSinLat_PROD
+        - group: iib10InternosHa_PROD
+        - name: adaptorUrl
+          value: "http://$(was.ip.nat.ibm):9080/wsAdaptor/wsAdaptorAuth?WSDL"
+        - name: binaryUrl
+          value: "http://$(was.ip.nat.ibm):9080$(binary.wsdl.path)"
+
+      - ${{ elseif eq(variables['Build.SourceBranchName'], 'release') }}:
+        - group: MqWasSinLat_QA
+        - group: iib10InternosHa_QA
+        - name: adaptorUrl
+          value: "http://$(was.ip.nat.ibm):9080/wsAdaptor/wsAdaptorAuth?WSDL"
+        - name: binaryUrl
+          value: "http://$(was.ip.nat.ibm):9080$(binary.wsdl.path)"
+
+      - ${{ else }}:
+        - group: MqWasSinLat_DESA
+        - group: iib10InternosHa_DESA
+        - name: adaptorUrl
+          value: "http://$(was.ip):9080/wsAdaptor/wsAdaptorAuth?WSDL"
+        - name: binaryUrl
+          value: "http://$(was.ip):9080$(binary.wsdl.path)"
+
+
+    steps:
+      - checkout: self
+        clean: true
+        fetchDepth: 1
+        
+      - task: file-creator@6
+        displayName: Crear tddDigital-config.properties
+        inputs:
+          filepath: 'EscuchadorContratosTDDigitalMDB/resources/tddDigital-config.properties'
+          filecontent: |
+            #DOCUMENTOS TDD
+            FTP.RUTA_LOCAL=/home/tddDigital/reportesLocales/
+            FTP.RUTA_REMOTA=/home/tddDigital/reportesLocales/
+            FTP.RUTA_JASPERS=/home/tddDigital/reportesJaspers/
+
+            #Colas Para Servicio BROKER 
+            omniagencias.host.core    = $(hostQM)
+            ommiagencias.ip.core      = $(ipQM)
+            omniagencias.manager.core = $(gatewayQM)
+            omniagencias.canal.core   = $(channelConnQM)
+            omniagencias.puerto.core  = $(portQM)
+            omniagencias.colareq.core = BROKER.TO.ENTORNO.ORACLE.LOAD.CM.REQ.LQ
+            omniagencias.colarsp.core = ENTORNO.CORE.TO.BROKER.RSP.LQ
+
+            #FIRMA DIGITAL DE DOCUMENTOS
+            pass.firma = 123
+
+            #COLAS MDB TDD DIGITAL 
+            tdddigital.host.mq     = $(hostQM)
+            tdddigital.ip.mq       = $(ipQM)
+            tdddigital.manager.mq  = $(gatewayQM)
+            tdddigital.canal.mq    = $(channelConnQM)
+            tdddigital.puerto.mq   = $(portQM)
+            tdddigital.colareq     = AS400.TO.MDB.TDDIGITAL.REQ.CL
+
+            #CONSTANTES LATINIA ENVIO CONTRATOS 
+            tdddigital.ref.template = plaAperturaTDDigital
+            tdddigital.ref.templatecancelacion = plaCancelacionTDD
+            tdddigital.ref.templateactivacion = plaActivacionTDD
+            tdddigital.ref.templaterenovacion = plaRenovacionTDD
+            tdddigital.ref.contract = refAperturaTDDigital
+            tdddigital.ref.product = AppPlanAlerta365
+            tdddigital.psw.product = AppPlanAlerta365
+            tdddigital.ref.company = AGRICOLA
+            tdddigital.url.adaptor = $(adaptorUrl)
+            tdddigital.url.binary  = $(binaryUrl)
+            tdddigital.login.enterprise = AGRICOLA
+
+            #Parametros para el Certificado
+            certificado.file=/home/tddDigital/reportesJaspers/mlopez2.p12
+            certificado.password=secreto
+          fileoverwrite: true
+
+      - template: templates/gradlew.yml@templates
+        parameters:
+          appName: '$(AppName)'
+          gradlewOptions: '--stacktrace --warning-mode all'
+          publishFiles: true
+          routeCopyFiles:
+              - folder: '$(AppName)/build/libs/'

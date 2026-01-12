@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="CartaCancelacion" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="e77b83a0-868b-4657-94e3-6a4e81c08498">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<property name="ireport.zoom" value="1.3310000000000006"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<subDataset name="dataset1" uuid="e956070b-5abd-4201-a70b-8b75211c85cf"/>
+	<parameter name="pDia" class="java.lang.String"/>
+	<parameter name="pMes" class="java.lang.String"/>
+	<parameter name="pAno" class="java.lang.String"/>
+	<parameter name="pNombreCliente" class="java.lang.String"/>
+	<parameter name="pTipoDocumento" class="java.lang.String"/>
+	<parameter name="pNumeroDocumento" class="java.lang.String"/>
+	<parameter name="pDescripcion1" class="java.lang.String"/>
+	<parameter name="pNumTarjeta1" class="java.lang.String"/>
+	<parameter name="pTipo1" class="java.lang.String"/>
+	<parameter name="pNombre1" class="java.lang.String"/>
+	<parameter name="pDescripcion2" class="java.lang.String"/>
+	<parameter name="pNumTarjeta2" class="java.lang.String"/>
+	<parameter name="pTipo2" class="java.lang.String"/>
+	<parameter name="pNombre2" class="java.lang.String"/>
+	<parameter name="pDescripcion3" class="java.lang.String"/>
+	<parameter name="pNumTarjeta3" class="java.lang.String"/>
+	<parameter name="pTipo3" class="java.lang.String"/>
+	<parameter name="pNombre3" class="java.lang.String"/>
+	<parameter name="pDescripcion4" class="java.lang.String"/>
+	<parameter name="pNumTarjeta4" class="java.lang.String"/>
+	<parameter name="pTipo4" class="java.lang.String"/>
+	<parameter name="pNombre4" class="java.lang.String"/>
+	<parameter name="pDescripcion5" class="java.lang.String"/>
+	<parameter name="pNumTarjeta5" class="java.lang.String"/>
+	<parameter name="pTipo5" class="java.lang.String"/>
+	<parameter name="pNombre5" class="java.lang.String"/>
+	<parameter name="pDescripcion6" class="java.lang.String"/>
+	<parameter name="pNumTarjeta6" class="java.lang.String"/>
+	<parameter name="pTipo6" class="java.lang.String"/>
+	<parameter name="pNombre6" class="java.lang.String"/>
+	<parameter name="pDescripcion7" class="java.lang.String"/>
+	<parameter name="pNumTarjeta7" class="java.lang.String"/>
+	<parameter name="pTipo7" class="java.lang.String"/>
+	<parameter name="pNombre7" class="java.lang.String"/>
+	<parameter name="pDescripcion8" class="java.lang.String"/>
+	<parameter name="pNumTarjeta8" class="java.lang.String"/>
+	<parameter name="pTipo8" class="java.lang.String"/>
+	<parameter name="pNombre8" class="java.lang.String"/>
+	<parameter name="pDireccionCliente" class="java.lang.String"/>
+	<parameter name="pFecha" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="49" splitType="Stretch">
+			<image>
+				<reportElement x="16" y="10" width="123" height="39" isPrintInFirstWholeBand="true" uuid="7db34f90-7552-4792-9cb6-8b21e4b78cd7"/>
+				<imageExpression><![CDATA["/imagenes/logo_BA01.gif"]]></imageExpression>
+			</image>
+		</band>
+	</title>
+	<detail>
+		<band height="676" splitType="Stretch">
+			<staticText>
+				<reportElement x="27" y="344" width="513" height="51" uuid="b1da9162-28e9-4f61-be79-398446bd40da"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11" isBold="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<text><![CDATA[Y me comprometo que la(s) Tarjeta(s) de débito, tanto titular como adicionales (si las hubiere), será(n) destruida(s) por mi cuenta, por lo que exonero al banco de toda responsabilidad. ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="27" y="422" width="513" height="40" uuid="3ead7b27-8eeb-4ae9-80bf-aee5148782fe"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<text><![CDATA[Nota: El Titular deberá notificar a los Tarjetahabientes adicionales que las tarjetas han sido canceladas. ]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="27" y="21" width="513" height="60" uuid="0bdf92cc-b22e-4f41-b7bf-9ecc110a5e06"/>
+				<textElement>
+					<font size="11"/>
+				</textElement>
+				<textFieldExpression><![CDATA["San Salvador, " + $P{pDia} + " de " + $P{pMes} + " de " + $P{pAno} + "\n" + "Señores" + "\n" + "Banco Agrícola, S.A"]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="27" y="81" width="513" height="60" uuid="0cd60673-9c73-4097-b349-ec04f0003625"/>
+				<textElement>
+					<font size="11"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Yo, " + $P{pNombreCliente} + " con " + $P{pTipoDocumento} + " N° " + $P{pNumeroDocumento} + ", solicito la cancelación y terminación del contrato de mi Tarjeta de Débito y las adicionales con los siguientes datos:"]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="27" y="159" width="134" height="20" uuid="ac9af15d-123e-4b7b-b3cf-352e52ce79b7"/>
+				<textFieldExpression><![CDATA[$P{pDescripcion1}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="161" y="159" width="130" height="20" uuid="75e1dd56-dd6d-47f2-9892-d2a298bdae4e"/>
+				<textFieldExpression><![CDATA[$P{pNumTarjeta1}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="291" y="159" width="65" height="20" uuid="5b54f5e4-126e-4625-a234-758a97271a8b"/>
+				<textFieldExpression><![CDATA[$P{pTipo1}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="27" y="179" width="134" height="20" uuid="4ca2449a-c071-49f4-a833-c5d6930b5c83"/>
+				<textFieldExpression><![CDATA[$P{pDescripcion2}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="161" y="179" width="130" height="20" uuid="e3aa2e45-5178-4689-86d2-cd5038387bfe"/>
+				<textFieldExpression><![CDATA[$P{pNumTarjeta2}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="291" y="179" width="65" height="20" uuid="88f6b9e4-ca84-44bb-b9ae-140ec399082f"/>
+				<textFieldExpression><![CDATA[$P{pTipo2}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement stretchType="RelativeToBandHeight" x="356" y="159" width="193" height="20" uuid="3678a31d-635e-42cb-adb3-5fbe70428389"/>
+				<textFieldExpression><![CDATA[$P{pNombre1}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement stretchType="RelativeToBandHeight" x="356" y="179" width="193" height="20" uuid="9c75a85e-c6c0-4ba7-bbff-4b36d9cc49fc"/>
+				<textFieldExpression><![CDATA[$P{pNombre2}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="27" y="199" width="134" height="20" uuid="a99fa27a-5c7c-4433-8462-7370fc92ef10"/>
+				<textFieldExpression><![CDATA[$P{pDescripcion3}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="161" y="199" width="130" height="20" uuid="61b84040-1378-49d4-a020-09933afc5774"/>
+				<textFieldExpression><![CDATA[$P{pNumTarjeta3}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="291" y="199" width="65" height="20" uuid="8d31ba54-2a47-4eb9-85c0-f1b36759de77"/>
+				<textFieldExpression><![CDATA[$P{pTipo3}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement stretchType="RelativeToBandHeight" x="356" y="199" width="193" height="20" uuid="f31aec8b-068a-4038-a14a-2b380ea8571f"/>
+				<textFieldExpression><![CDATA[$P{pNombre3}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="27" y="219" width="134" height="20" uuid="3116907b-e673-4900-9fa7-abfcf0f41f1b"/>
+				<textFieldExpression><![CDATA[$P{pDescripcion4}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="161" y="219" width="130" height="20" uuid="607aa8da-d851-4573-a2bf-2c2fdc2116f5"/>
+				<textFieldExpression><![CDATA[$P{pNumTarjeta4}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="291" y="219" width="65" height="20" uuid="3ba9383e-15af-4aca-aea6-bb2dfe4780d4"/>
+				<textFieldExpression><![CDATA[$P{pTipo4}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement stretchType="RelativeToBandHeight" x="356" y="219" width="193" height="20" uuid="a4352a82-88c1-4b21-8b50-4d930c10692b"/>
+				<textFieldExpression><![CDATA[$P{pNombre4}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="27" y="239" width="134" height="20" uuid="c9961e34-0b70-4ad4-9d1b-bf2b7e263611"/>
+				<textFieldExpression><![CDATA[$P{pDescripcion5}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="161" y="239" width="130" height="20" uuid="7d3924c4-3d5d-4b0a-a591-0be1989ba429"/>
+				<textFieldExpression><![CDATA[$P{pNumTarjeta5}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="291" y="239" width="65" height="20" uuid="f616a677-34a7-42ce-828f-866f9179f25a"/>
+				<textFieldExpression><![CDATA[$P{pTipo5}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement stretchType="RelativeToBandHeight" x="356" y="239" width="193" height="20" uuid="b4eb9e76-2feb-4dd1-96ab-d25f0ba4a9cd"/>
+				<textFieldExpression><![CDATA[$P{pNombre5}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="27" y="259" width="134" height="20" uuid="bd84bb16-7426-44a6-94db-186ab89797ce"/>
+				<textFieldExpression><![CDATA[$P{pDescripcion6}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="161" y="259" width="130" height="20" uuid="7f21ab4c-8137-4edb-9c8f-93bf5d846d45"/>
+				<textFieldExpression><![CDATA[$P{pNumTarjeta6}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="291" y="259" width="65" height="20" uuid="9aaf69b0-3c3d-43cf-80d6-eb1c78639c24"/>
+				<textFieldExpression><![CDATA[$P{pTipo6}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement stretchType="RelativeToBandHeight" x="356" y="259" width="193" height="20" uuid="8062a135-7340-4f7e-844f-8a900d249c7a"/>
+				<textFieldExpression><![CDATA[$P{pNombre6}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="27" y="279" width="134" height="20" uuid="30d25c5a-208d-4307-819f-68115f9ca72e"/>
+				<textFieldExpression><![CDATA[$P{pDescripcion7}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="161" y="279" width="130" height="20" uuid="c7940d9a-eec0-4285-a81d-c15251f2cee8"/>
+				<textFieldExpression><![CDATA[$P{pNumTarjeta7}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="291" y="279" width="65" height="20" uuid="6f5d1422-3e3f-4141-ae29-32e5002a1c6a"/>
+				<textFieldExpression><![CDATA[$P{pTipo7}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement stretchType="RelativeToBandHeight" x="356" y="279" width="193" height="20" uuid="8b3ae21a-71db-429b-88fb-13bb91bf6354"/>
+				<textFieldExpression><![CDATA[$P{pNombre7}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="27" y="299" width="134" height="20" uuid="0d0ed69b-ba9c-4084-85a1-8761b9e3a8ee"/>
+				<textFieldExpression><![CDATA[$P{pDescripcion8}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="161" y="299" width="130" height="20" uuid="1d0ed593-a20e-45b0-a420-3037ece45156"/>
+				<textFieldExpression><![CDATA[$P{pNumTarjeta8}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="291" y="299" width="65" height="20" uuid="4fc2de90-ef8c-4420-9beb-25a530e3b4e4"/>
+				<textFieldExpression><![CDATA[$P{pTipo8}]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement stretchType="RelativeToBandHeight" x="356" y="299" width="193" height="20" uuid="54bcf26f-d545-417d-8a5c-43a957cdf3a2"/>
+				<textFieldExpression><![CDATA[$P{pNombre8}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="27" y="526" width="299" height="106" uuid="d70625bf-0cb8-402a-9a51-8c8d09212c85"/>
+				<textElement verticalAlignment="Bottom"/>
+				<textFieldExpression><![CDATA["Firmado electrónicamente por:\n" + $P{pNombreCliente}+"\n" +
+"Documento de Identidad: "+$P{pNumeroDocumento}+ "\n" +
+"Fecha: " + $P{pFecha}+ "\n"+
+"Dirección: " + $P{pDireccionCliente} +"\n"]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="21" y="632" width="287" height="1" uuid="8aa96226-22f8-49a2-92a9-b2f2ea141054"/>
+			</line>
+			<staticText>
+				<reportElement x="104" y="633" width="101" height="15" uuid="b4e31282-5927-4c2d-89b2-0c0edea72cc5"/>
+				<textElement textAlignment="Center" verticalAlignment="Bottom">
+					<font fontName="SansSerif" size="10"/>
+				</textElement>
+				<text><![CDATA[CLIENTE]]></text>
+			</staticText>
+		</band>
+	</detail>
+</jasperReport>

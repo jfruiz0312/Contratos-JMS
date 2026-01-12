@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="TerminosCondicionesTDDigital" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="e77b83a0-868b-4657-94e3-6a4e81c08498">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<property name="ireport.zoom" value="1.3310000000000006"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<subDataset name="dataset1" uuid="e956070b-5abd-4201-a70b-8b75211c85cf"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="51" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="31" width="572" height="20" uuid="44ad8319-c0d3-4074-a1cb-bc472739ca08"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[TÉRMINOS Y CONDICIONES PARA EL USO DE TARJETA DE DÉBITO DIGITAL]]></text>
+			</staticText>
+		</band>
+	</title>
+	<detail>
+		<band height="676" splitType="Stretch">
+			<staticText>
+				<reportElement x="16" y="81" width="539" height="17" uuid="61cb21c2-6466-4caa-bbcf-362e3894bef0"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11" isBold="true"/>
+					<paragraph lineSpacing="1_1_2"/>
+				</textElement>
+				<text><![CDATA[OBJETO DEL SERVICIO.
+]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="16" y="18" width="539" height="51" uuid="49c87c59-d1b5-426e-9f36-db32187add2f"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11"/>
+					<paragraph lineSpacing="Single" lineSpacingSize="1.2"/>
+				</textElement>
+				<text><![CDATA[Como parte de los servicios de tarjeta de débito, banca electrónica o por internet y banca móvil que el “CLIENTE” ha contratado con Banco Agrícola S.A.  “BANCO”, ahora te ofrecemos la funcionalidad de tarjeta de débito digital, la cual, debido a las características especiales de esta aplicación móvil, se rige por las condiciones siguientes:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="16" y="98" width="539" height="59" uuid="936f8833-d963-4d8e-b993-8f8dec7bb050"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11" isBold="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<text><![CDATA[A través de la aplicación Banca Móvil, el BANCO pone a disposición el servicio de emisión de tarjeta de débito para uso en forma digital. Esta tarjeta le permitirá realizar transacciones por medio de POS físicos o a través del comercio electrónico. Además, tendrá la opción de incorporar la tarjeta en la billetera móvil, siempre y cuando cumpla con los requerimientos técnicos establecidos para cada dispositivo móvil.
+]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="16" y="163" width="539" height="17" uuid="f090a00b-08f8-4d6e-8a58-c334a4cd5a97"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11" isBold="true"/>
+					<paragraph lineSpacing="1_1_2"/>
+				</textElement>
+				<text><![CDATA[CONDICIONES DEL SERVICIO.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="16" y="180" width="539" height="80" uuid="05161bfc-9ef3-4723-b7c0-713795ee8df9"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11" isBold="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<text><![CDATA[1. El cliente solo podrá tener una tarjeta de débito titular.
+2. La emisión de la tarjeta será de tipo Clásica o Preferencial dependiendo el segmento al cual pertenezca el cliente.
+3. Para incorporar la Tarjeta de débito Digital en la billetera móvil, el dispositivo móvil debe tener una antena NFC y permitir su uso por BANCA MÓVIL.
+4. El CLIENTE deberá definir a BANCA MÓVIL como aplicación predeterminada para pagos.
+]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="16" y="272" width="539" height="17" uuid="73bb4b81-f337-4028-9e9e-ad67441759f5"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11" isBold="true"/>
+					<paragraph lineSpacing="1_1_2"/>
+				</textElement>
+				<text><![CDATA[CONDICIONES PARA REALIZAR LOS PAGOS.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="16" y="291" width="539" height="42" uuid="740db258-8d21-49d6-9465-95065ed55b58"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11" isBold="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<text><![CDATA[1. La antena NFC debe estar activa.
+2. EL CLIENTE debe elegir la tarjeta de débito digital en la función pagar y acercar el dispositivo móvil al POS.
+3. El comercio debe aceptar pagos con NFC.
+]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="16" y="348" width="539" height="17" uuid="f1853587-988e-4068-8ef0-14375424ba69"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11" isBold="true"/>
+					<paragraph lineSpacing="1_1_2"/>
+				</textElement>
+				<text><![CDATA[RESPONSABILIDAD DEL CLIENTE.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="16" y="365" width="539" height="96" uuid="b1da9162-28e9-4f61-be79-398446bd40da"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11" isBold="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<text><![CDATA[1. Debe tener fondos suficientes en la cuenta de depósitos integrada a su tarjeta de débito digital para completar cada pago.
+2. El cliente es responsable del uso, seguridad y confidencialidad de sus claves de acceso y métodos de identificación para los servicios de tarjeta de débito digital de la misma forma que con la aplicación Banca Móvil.
+3. Reportar inmediatamente al BANCO en caso de robo o extravío del dispositivo móvil al número telefónico 2210-0000. En caso de no hacerlo, el cliente será el único responsable de los daños que ocurran.
+]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="16" y="473" width="539" height="17" uuid="cdf9b417-b4e5-4f54-9b2b-75a6c677fa7d"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11" isBold="true"/>
+					<paragraph lineSpacing="1_1_2"/>
+				</textElement>
+				<text><![CDATA[CAUSALES DE SUSPENSIÓN O TERMINACIÓN.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="16" y="490" width="539" height="31" uuid="8de9defe-9eca-414a-897a-4147df02fc15"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11" isBold="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<text><![CDATA[1. El BANCO podrá suspender el uso de la tarjeta de débito digital por razones técnicas, operativas, de seguridad y mal uso del medio de pago.
+
+]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="16" y="533" width="539" height="29" uuid="3ead7b27-8eeb-4ae9-80bf-aee5148782fe"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<text><![CDATA[En lo no previsto, se aplican las condiciones establecidas en los contratos de tarjeta de débito y de servicios de banca electrónica o Banca Móvil.
+
+]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="16" y="576" width="539" height="20" uuid="1bff939b-95ad-44bf-b201-5eb19a7c61ca"/>
+				<textElement textAlignment="Justified">
+					<font fontName="SansSerif" size="11"/>
+					<paragraph lineSpacing="1_1_2"/>
+				</textElement>
+				<text><![CDATA[El CLIENTE declara haber leído y acepta las condiciones de uso de tarjeta de débito digital.]]></text>
+			</staticText>
+		</band>
+	</detail>
+</jasperReport>

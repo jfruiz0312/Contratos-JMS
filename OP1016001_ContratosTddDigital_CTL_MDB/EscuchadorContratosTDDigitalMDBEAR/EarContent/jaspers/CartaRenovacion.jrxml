@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="TerminosCondicionesTDDigital" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="e77b83a0-868b-4657-94e3-6a4e81c08498">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<property name="ireport.zoom" value="1.3310000000000006"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="279"/>
+	<subDataset name="dataset1" uuid="e956070b-5abd-4201-a70b-8b75211c85cf"/>
+	<parameter name="pNombreCliente" class="java.lang.String"/>
+	<parameter name="pNumeroDocumento" class="java.lang.String"/>
+	<parameter name="pNumeroTarjeta" class="java.lang.String"/>
+	<parameter name="pDireccionCliente" class="java.lang.String"/>
+	<parameter name="pDescripcionTarjeta" class="java.lang.String"/>
+	<parameter name="pLugarFecha" class="java.lang.String"/>
+	<parameter name="pFecha" class="java.lang.String"/>
+	<parameter name="pNumeroTarjetaEntregar" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="49" splitType="Stretch">
+			<image>
+				<reportElement x="16" y="10" width="123" height="39" isPrintInFirstWholeBand="true" uuid="7db34f90-7552-4792-9cb6-8b21e4b78cd7"/>
+				<imageExpression><![CDATA["/imagenes/logo_BA01.gif"]]></imageExpression>
+			</image>
+		</band>
+	</title>
+	<detail>
+		<band height="676" splitType="Stretch">
+			<textField>
+				<reportElement x="27" y="91" width="513" height="48" uuid="0bdf92cc-b22e-4f41-b7bf-9ecc110a5e06"/>
+				<textElement>
+					<font size="11" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA["SEÑORES\nBANCO AGRICOLA, S.A\nPresente\n"]]></textFieldExpression>
+			</textField>
+			<textField isStretchWithOverflow="true">
+				<reportElement x="27" y="183" width="513" height="235" isPrintWhenDetailOverflows="true" uuid="0cd60673-9c73-4097-b349-ec04f0003625"/>
+				<textElement textAlignment="Justified">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Por medio de la presente, hago constar que solicité la Reposición de mi tarjeta de débito con el número "
++ $P{pNumeroTarjeta}.substring(0, 4) + "-XXXX-XXXX-" + $P{pNumeroTarjeta}.substring(12)
++ " desde el Canal de Kioskos. Asimismo, hago constar que en fecha "
++ $P{pLugarFecha}
++ ", recibí de Banco Agrícola, S.A. la nueva tarjeta correspondiente. Por lo tanto, autorizo la activación del nuevo número asignado, detallado a continuación y eximo al Banco de cualquier actividad u operación relacionada con la tarjeta anterior a partir de hoy.\n\nAdicionalmente, se me ha informado que las tarjetas de débito VISA adicionales, en caso de existir, han sido canceladas. Por lo tanto, asumo la responsabilidad de comunicar a los tarjetahabientes adicionales que dichas tarjetas han quedado deshabilitadas."]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="27" y="526" width="299" height="106" uuid="d70625bf-0cb8-402a-9a51-8c8d09212c85"/>
+				<textElement verticalAlignment="Bottom"/>
+				<textFieldExpression><![CDATA["Firmado electrónicamente por:\n" +
+$P{pNombreCliente} + "\n" +
+"Documento de Identidad: " + $P{pNumeroDocumento} + "\n" +
+"Fecha: " + $P{pFecha} + "\n"  +
+"Dirección: " + $P{pDireccionCliente}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="21" y="632" width="287" height="1" uuid="8aa96226-22f8-49a2-92a9-b2f2ea141054"/>
+			</line>
+			<staticText>
+				<reportElement x="104" y="633" width="101" height="15" uuid="b4e31282-5927-4c2d-89b2-0c0edea72cc5"/>
+				<textElement textAlignment="Center" verticalAlignment="Bottom">
+					<font fontName="SansSerif" size="10"/>
+				</textElement>
+				<text><![CDATA[CLIENTE]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="27" y="418" width="112" height="60" uuid="c6224271-34ac-47cc-941f-556f67e19036"/>
+				<textElement>
+					<font size="11" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Número de tarjeta: " + "\n" + "Tipo de Tarjeta: " + "\n" + "DUI de Cliente: "]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="139" y="418" width="374" height="60" uuid="60d40153-7ab6-450a-9d24-55f55f87c351"/>
+				<textElement>
+					<font size="11" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pNumeroTarjetaEntregar}.substring(0, 4) + "-XXXX-XXXX-" + $P{pNumeroTarjetaEntregar}.substring(12) + "\n" + $P{pDescripcionTarjeta}  + "\n" + $P{pNumeroDocumento}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="27" y="146" width="513" height="34" uuid="d34c7f32-aaa8-4462-9479-a84c7c9bea41"/>
+				<textElement verticalAlignment="Top">
+					<font size="11" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Estimados Señores: "]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="338" y="0" width="223" height="31" uuid="721a7531-bb96-42d6-a73b-59d061d299b5"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA["San Salvador, "    + $P{pLugarFecha}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+</jasperReport>

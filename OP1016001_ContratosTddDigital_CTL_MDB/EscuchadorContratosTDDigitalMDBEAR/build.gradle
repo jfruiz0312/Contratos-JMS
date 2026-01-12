@@ -1,0 +1,86 @@
+allprojects {
+
+    apply plugin: 'java'
+    apply plugin: 'eclipse'
+    apply plugin: 'jacoco'
+
+    repositories {
+                maven {
+                        credentials{
+                                username = "${artifactory_user}"
+                		password = "${artifactory_password}"
+                	}
+                        url "${artifactory_contextUrl}/maven-bancoagricola"
+                }
+        }
+}
+
+apply plugin: 'ear'
+
+
+dependencies {
+	//Se definen los proyectos (módulos) del ear
+	deploy project(path:':EscuchadorContratosTDDigitalMDB', configuration:'archives')
+	
+	earlib 'org.apache.logging.log4j:log4j-core:2.25.3'
+    earlib 'org.apache.logging.log4j:log4j-api:2.25.3'
+    earlib 'org.dom4j:dom4j:2.1.3'
+		
+	earlib 'org.json:json:20231013'
+	
+	//earlib 'javax.xml.rpc:javax.xml.rpc-api:1.1.2'
+	earlib 'javax.ejb:javax.ejb-api:3.2'
+	earlib 'javax.jms:javax.jms-api:2.0.1'
+
+    earlib 'com.fasterxml.jackson.core:jackson-core:2.15.4'
+    earlib 'com.fasterxml.jackson.core:jackson-databind:2.15.4'
+    earlib 'com.fasterxml.jackson.core:jackson-annotations:2.15.4'
+	earlib 'org.springframework:spring-beans:5.2.22.RELEASE'
+	earlib 'org.springframework:spring-core:4.3.15'
+	
+	earlib 'commons-codec:commons-codec:1.5'
+	earlib 'commons-collections:commons-collections:3.2.2'
+	earlib 'commons-beanutils:commons-beanutils:1.11.0'
+	
+	// Librerías para envío de Latinia
+    earlib 'ldata-mbinarystore-stub:ldata-mbinarystore-stub:395-1.2.0'
+    earlib 'limsp-messages:limsp-messages:395.1.3.1'
+    earlib 'limsp3-adaptor-wsauth-stub:limsp3-adaptor-wsauth-stub:394-1.7.0'
+    earlib 'lutil-idgenerator:lutil-idgenerator:2.0'
+    runtimeOnly 'exml:exml:7.0'
+	
+	earlib 'xerces:xercesImpl:2.12.2'
+    earlib 'com.itextpdf:itextpdf:5.5.13.4'
+
+    earlib 'com.github.librepdf:openpdf:1.3.29'
+
+    earlib("commons-io:commons-io:2.21.0")
+
+    earlib ("net.sf.jasperreports:jasperreports:6.21.5") {
+        exclude group: 'org.olap4j', module: 'olap4j'
+        exclude group: 'com.lowagie', module: 'itext'
+    }
+
+    earlib 'org.apache.commons:commons-lang3:3.18.0'
+	
+	//SOLO SON NECESARIOS EN TIEMPO DE EJECUCION
+	earlib 'exml:exml:7.0'
+	
+}
+
+sourceSets {
+    main {
+        resources {
+		
+            srcDir 'EarContent'
+        }
+    }
+}
+
+ear {
+	archiveName ='EscuchadorContratosTDDigitalMDBEAR.ear'
+	//duplicatesStrategy = DuplicatesStrategy.EXCLUD
+	metaInf{
+		from 'META-INF'
+	}
+}
